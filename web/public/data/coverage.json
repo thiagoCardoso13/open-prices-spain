@@ -1,0 +1,935 @@
+{
+  "as_of": "2026-12-04",
+  "by_chain": [
+    {
+      "chain": "Bonpreu",
+      "records": 165,
+      "usable": 144
+    },
+    {
+      "chain": "Mercadona",
+      "records": 160,
+      "usable": 120
+    },
+    {
+      "chain": "Supeco",
+      "records": 146,
+      "usable": 85
+    },
+    {
+      "chain": "Carrefour",
+      "records": 125,
+      "usable": 88
+    },
+    {
+      "chain": "Lidl",
+      "records": 120,
+      "usable": 84
+    },
+    {
+      "chain": "Alcampo",
+      "records": 87,
+      "usable": 39
+    },
+    {
+      "chain": "Dia",
+      "records": 27,
+      "usable": 18
+    },
+    {
+      "chain": "Eroski",
+      "records": 26,
+      "usable": 12
+    },
+    {
+      "chain": "Lupa",
+      "records": 24,
+      "usable": 16
+    },
+    {
+      "chain": "Consum",
+      "records": 22,
+      "usable": 17
+    },
+    {
+      "chain": "Gadis",
+      "records": 20,
+      "usable": 13
+    },
+    {
+      "chain": "Hiper Asia",
+      "records": 20,
+      "usable": 11
+    },
+    {
+      "chain": "Ahorramas",
+      "records": 17,
+      "usable": 13
+    },
+    {
+      "chain": "Caprabo",
+      "records": 17,
+      "usable": 14
+    },
+    {
+      "chain": "Supercash Solano",
+      "records": 17,
+      "usable": 12
+    },
+    {
+      "chain": "Aldi",
+      "records": 14,
+      "usable": 10
+    },
+    {
+      "chain": "Mi Alcampo",
+      "records": 13,
+      "usable": 12
+    },
+    {
+      "chain": "BonÀrea",
+      "records": 12,
+      "usable": 5
+    },
+    {
+      "chain": "Glòries",
+      "records": 12,
+      "usable": 2
+    },
+    {
+      "chain": "Centro Social de Mayores Santiago y Zaraiche",
+      "records": 10,
+      "usable": 8
+    },
+    {
+      "chain": "Covirán",
+      "records": 10,
+      "usable": 10
+    },
+    {
+      "chain": "BM",
+      "records": 9,
+      "usable": 4
+    },
+    {
+      "chain": "C.C. Las Arenas",
+      "records": 9,
+      "usable": 7
+    },
+    {
+      "chain": "Herbolario Navarro",
+      "records": 9,
+      "usable": 0
+    },
+    {
+      "chain": "Primaprix",
+      "records": 9,
+      "usable": 5
+    },
+    {
+      "chain": "HiperDino",
+      "records": 8,
+      "usable": 3
+    },
+    {
+      "chain": "Diskont",
+      "records": 7,
+      "usable": 6
+    },
+    {
+      "chain": "Centro Comercial Carrefour",
+      "records": 6,
+      "usable": 4
+    },
+    {
+      "chain": "Mercado Navarra",
+      "records": 6,
+      "usable": 5
+    },
+    {
+      "chain": "DIA&GO",
+      "records": 5,
+      "usable": 5
+    },
+    {
+      "chain": "Novavenda",
+      "records": 5,
+      "usable": 3
+    },
+    {
+      "chain": "Alimerka",
+      "records": 4,
+      "usable": 3
+    },
+    {
+      "chain": "El Corte Inglés",
+      "records": 4,
+      "usable": 4
+    },
+    {
+      "chain": "Bonarea",
+      "records": 3,
+      "usable": 3
+    },
+    {
+      "chain": "Condis",
+      "records": 3,
+      "usable": 3
+    },
+    {
+      "chain": "Ecoshop Rama",
+      "records": 3,
+      "usable": 2
+    },
+    {
+      "chain": "Medievo",
+      "records": 3,
+      "usable": 2
+    },
+    {
+      "chain": "Sorli Discau",
+      "records": 3,
+      "usable": 3
+    },
+    {
+      "chain": "Avenida Otero Pedrayo",
+      "records": 2,
+      "usable": 2
+    },
+    {
+      "chain": "Cash Fresh",
+      "records": 2,
+      "usable": 2
+    },
+    {
+      "chain": "Coaliment",
+      "records": 2,
+      "usable": 2
+    },
+    {
+      "chain": "Costco",
+      "records": 2,
+      "usable": 1
+    },
+    {
+      "chain": "Decathlon",
+      "records": 2,
+      "usable": 0
+    },
+    {
+      "chain": "El Cambio",
+      "records": 2,
+      "usable": 2
+    },
+    {
+      "chain": "HiperDino Express",
+      "records": 2,
+      "usable": 0
+    },
+    {
+      "chain": "Hiperdino",
+      "records": 2,
+      "usable": 0
+    },
+    {
+      "chain": "Masymas",
+      "records": 2,
+      "usable": 1
+    },
+    {
+      "chain": "Oviedo",
+      "records": 2,
+      "usable": 2
+    },
+    {
+      "chain": "Sqrups!",
+      "records": 2,
+      "usable": 0
+    },
+    {
+      "chain": "Supermercados Dia",
+      "records": 2,
+      "usable": 1
+    },
+    {
+      "chain": "Supermercats Coaliment",
+      "records": 2,
+      "usable": 2
+    },
+    {
+      "chain": "Un altre món",
+      "records": 2,
+      "usable": 0
+    },
+    {
+      "chain": "Valcarce",
+      "records": 2,
+      "usable": 2
+    },
+    {
+      "chain": "Amazon",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Anambra",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Ballenoil",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "Bar Avilés",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "Benalup-Casas Viejas",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "CC Marineda City",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Calle de Juan Duque",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "Dumbo",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "E.Leclerc",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Economy Cash",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "El Jamón",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Farruco",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Fnac",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "FormyCake",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Froiz",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Frutas Pablos",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Fuenlabrada",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Granier",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Hiper Usera",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Lupa Supermercados",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "Makro",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "Maskom",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Moana PortSaplaya",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Monasterio de San Isidro de Dueñas",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Palacio Real de Olite",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Polígon industrial de Llevant",
+      "records": 1,
+      "usable": 1
+    },
+    {
+      "chain": "Veritas",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "Villarcayo",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "Zirkolika",
+      "records": 1,
+      "usable": 0
+    },
+    {
+      "chain": "minymas tiendas",
+      "records": 1,
+      "usable": 1
+    }
+  ],
+  "by_month": [
+    {
+      "month": "2017-02",
+      "records": 1
+    },
+    {
+      "month": "2017-03",
+      "records": 1
+    },
+    {
+      "month": "2017-07",
+      "records": 3
+    },
+    {
+      "month": "2018-10",
+      "records": 7
+    },
+    {
+      "month": "2023-11",
+      "records": 1
+    },
+    {
+      "month": "2023-12",
+      "records": 41
+    },
+    {
+      "month": "2024-01",
+      "records": 56
+    },
+    {
+      "month": "2024-02",
+      "records": 44
+    },
+    {
+      "month": "2024-03",
+      "records": 37
+    },
+    {
+      "month": "2024-04",
+      "records": 9
+    },
+    {
+      "month": "2024-05",
+      "records": 12
+    },
+    {
+      "month": "2024-06",
+      "records": 20
+    },
+    {
+      "month": "2024-07",
+      "records": 8
+    },
+    {
+      "month": "2024-08",
+      "records": 9
+    },
+    {
+      "month": "2024-09",
+      "records": 33
+    },
+    {
+      "month": "2024-10",
+      "records": 7
+    },
+    {
+      "month": "2024-11",
+      "records": 13
+    },
+    {
+      "month": "2024-12",
+      "records": 15
+    },
+    {
+      "month": "2025-01",
+      "records": 20
+    },
+    {
+      "month": "2025-02",
+      "records": 12
+    },
+    {
+      "month": "2025-03",
+      "records": 8
+    },
+    {
+      "month": "2025-04",
+      "records": 11
+    },
+    {
+      "month": "2025-05",
+      "records": 7
+    },
+    {
+      "month": "2025-06",
+      "records": 23
+    },
+    {
+      "month": "2025-07",
+      "records": 13
+    },
+    {
+      "month": "2025-08",
+      "records": 18
+    },
+    {
+      "month": "2025-09",
+      "records": 12
+    },
+    {
+      "month": "2025-10",
+      "records": 14
+    },
+    {
+      "month": "2025-11",
+      "records": 291
+    },
+    {
+      "month": "2025-12",
+      "records": 10
+    },
+    {
+      "month": "2026-01",
+      "records": 38
+    },
+    {
+      "month": "2026-02",
+      "records": 43
+    },
+    {
+      "month": "2026-03",
+      "records": 10
+    },
+    {
+      "month": "2026-04",
+      "records": 87
+    },
+    {
+      "month": "2026-05",
+      "records": 12
+    },
+    {
+      "month": "2026-06",
+      "records": 64
+    },
+    {
+      "month": "2026-07",
+      "records": 9
+    },
+    {
+      "month": "2026-08",
+      "records": 22
+    },
+    {
+      "month": "2026-09",
+      "records": 18
+    },
+    {
+      "month": "2026-10",
+      "records": 79
+    },
+    {
+      "month": "2026-11",
+      "records": 44
+    },
+    {
+      "month": "2026-12",
+      "records": 35
+    }
+  ],
+  "by_province": [
+    {
+      "province": "Barcelona",
+      "records": 516
+    },
+    {
+      "province": "Madrid",
+      "records": 138
+    },
+    {
+      "province": "Girona",
+      "records": 62
+    },
+    {
+      "province": "Valencia",
+      "records": 57
+    },
+    {
+      "province": "Alicante",
+      "records": 55
+    },
+    {
+      "province": "Murcia",
+      "records": 48
+    },
+    {
+      "province": "Granada",
+      "records": 36
+    },
+    {
+      "province": "Gipuzkoa",
+      "records": 36
+    },
+    {
+      "province": "Burgos",
+      "records": 27
+    },
+    {
+      "province": "Santa Cruz de Tenerife",
+      "records": 27
+    },
+    {
+      "province": "Pontevedra",
+      "records": 27
+    },
+    {
+      "province": "Málaga",
+      "records": 27
+    },
+    {
+      "province": "León",
+      "records": 18
+    },
+    {
+      "province": "A Coruña",
+      "records": 18
+    },
+    {
+      "province": "Las Palmas",
+      "records": 17
+    },
+    {
+      "province": "Asturias",
+      "records": 15
+    },
+    {
+      "province": "Bizkaia",
+      "records": 14
+    },
+    {
+      "province": "Cádiz",
+      "records": 11
+    },
+    {
+      "province": "Illes Balears",
+      "records": 11
+    },
+    {
+      "province": "Unknown",
+      "records": 10
+    },
+    {
+      "province": "Zaragoza",
+      "records": 10
+    },
+    {
+      "province": "Navarra",
+      "records": 10
+    },
+    {
+      "province": "Tarragona",
+      "records": 5
+    },
+    {
+      "province": "Sevilla",
+      "records": 5
+    },
+    {
+      "province": "Cantabria",
+      "records": 4
+    },
+    {
+      "province": "Toledo",
+      "records": 3
+    },
+    {
+      "province": "Palencia",
+      "records": 3
+    },
+    {
+      "province": "Castellón",
+      "records": 3
+    },
+    {
+      "province": "Valladolid",
+      "records": 3
+    },
+    {
+      "province": "Ourense",
+      "records": 3
+    },
+    {
+      "province": "Salamanca",
+      "records": 1
+    }
+  ],
+  "duplicates_skipped": 0,
+  "flag_counts": {
+    "discounted": 49,
+    "implausible_price": 3,
+    "no_date": 3,
+    "no_postcode": 10,
+    "no_product": 32,
+    "no_quantity": 348,
+    "not_eur": 8,
+    "not_supermarket": 214,
+    "unknown_unit": 1
+  },
+  "freshness": {
+    "last_12_months": 464,
+    "share": 0.3803
+  },
+  "most_needed": [
+    {
+      "chains": [
+        "Bonpreu",
+        "El Corte Inglés"
+      ],
+      "code": "8410109115543",
+      "name": "100% cacao puro natural",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Mercadona"
+      ],
+      "code": "8423102210351",
+      "name": "100% trigo espelta integral",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Carrefour",
+        "Centro Comercial Carrefour"
+      ],
+      "code": "8431876267051",
+      "name": "Agua mineral con gas",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Dia"
+      ],
+      "code": "8480017269140",
+      "name": "Almejones al natural",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Avenida Otero Pedrayo",
+        "Mercadona"
+      ],
+      "code": "8480000348654",
+      "name": "Almendra al natural - Hacendado",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Carrefour",
+        "Centro Comercial Carrefour"
+      ],
+      "code": "84151087",
+      "name": "Amstel",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Bonpreu"
+      ],
+      "code": "8422410793372",
+      "name": "Arròs basmati",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Bonpreu"
+      ],
+      "code": "8422410583164",
+      "name": "Arròs llarg",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Lidl"
+      ],
+      "code": "20573768",
+      "name": "Atún Claro al Natural",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Carrefour"
+      ],
+      "code": "8431876069556",
+      "name": "Atún Claro en Aceite de Oliva",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Bonpreu"
+      ],
+      "code": "8422410136469",
+      "name": "Avellanas KM 0",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Mercadona"
+      ],
+      "code": "8480000093493",
+      "name": "Barritas Muesli Chocolate",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Mercadona"
+      ],
+      "code": "8480000239266",
+      "name": "Bebida de almendra 0% azúcares",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Carrefour",
+        "Centro Social de Mayores Santiago y Zaraiche"
+      ],
+      "code": "8431876287363",
+      "name": "Boquerones Aove Extra",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Bonpreu"
+      ],
+      "code": "8422410635054",
+      "name": "Cacao puro en polvo",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "El Cambio"
+      ],
+      "code": "8422584091168",
+      "name": "Cacao puro en polvo",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Lidl"
+      ],
+      "code": "4056489600725",
+      "name": "Cafe natural",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Coaliment",
+        "Condis"
+      ],
+      "code": "8410762221667",
+      "name": "casa Tarradellas pollo bacon quién",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Bonpreu"
+      ],
+      "code": "8422410082650",
+      "name": "Cheddar",
+      "needs": 1,
+      "observations": 2
+    },
+    {
+      "chains": [
+        "Supeco"
+      ],
+      "code": "8445291295810",
+      "name": "Chocolate con leche y galleta",
+      "needs": 1,
+      "observations": 2
+    }
+  ],
+  "products": {
+    "distinct": 1093,
+    "in_several_chains": 25,
+    "single_observation": 1010,
+    "with_history": 7
+  },
+  "records": 1220,
+  "rejected": 0,
+  "source": {
+    "country": "ES",
+    "licence": "ODbL",
+    "name": "Open Prices (Open Food Facts)",
+    "url": "https://prices.openfoodfacts.org"
+  },
+  "usable": 832
+}

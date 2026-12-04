@@ -15,6 +15,19 @@ to Open Prices. Measured on 2026-12-03, Spain has 1,220 prices and only 8 produc
 more observations, so a price history is not possible. The honest, useful result is a report on
 what the data covers and where it is thin.
 
+## Build the snapshot
+
+```bash
+cd ingest
+python3.12 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
+PYTHONPATH=src .venv/bin/python -m price_tracker   # writes web/public/data/coverage.json
+```
+
+The client identifies itself with a User-Agent, reads 100 records per page with a pause
+between pages, and retries transient errors with doubling waits. It stops with an error if a
+record comes from another country (the API ignores unknown filters silently), and it keeps the
+old snapshot if the API answers with nothing.
+
 ## Layout
 
 - `ingest/`: Python package for parsing, quality flags and coverage metrics.
