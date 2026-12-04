@@ -39,7 +39,9 @@ def build_report(checked: Iterable[Checked], as_of: date, top: int = 20) -> dict
             continue
         entry = products[o.product_code]
         entry["obs"] += 1
-        entry["chains"].add(o.chain)
+        # Only supermarkets count as chains: a mall or a day centre is not a place to compare.
+        if o.location_kind == "supermarket":
+            entry["chains"].add(o.chain)
         entry["name"] = entry["name"] or o.product_name
 
     thin = [

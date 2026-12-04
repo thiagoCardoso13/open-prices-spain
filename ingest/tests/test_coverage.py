@@ -65,3 +65,15 @@ def test_freshness_counts_the_last_twelve_months():
     rows = [rec(1, "2026-11-01"), rec(2, "2025-12-05"), rec(3, "2025-12-03"), rec(4, None)]
     report = build_report(check_all(parse_record(r) for r in rows), AS_OF)
     assert report["freshness"]["last_12_months"] == 2
+
+
+def test_only_supermarkets_count_as_chains_for_a_product():
+    def rec(i, kind, brand):
+        return {"id": i, "type": "PRODUCT", "product_code": "P", "price": 1.0, "currency": "EUR",
+                "date": "2026-10-01", "product": {"code": "P", "product_name": "Pan"},
+                "location": {"osm_brand": brand, "osm_tag_value": kind}}
+
+    rows = [rec(1, "supermarket", "Lidl"), rec(2, "mall", "Centro Comercial X")]
+    report = build_report(check_all(parse_record(r) for r in rows), AS_OF)
+    assert report["products"]["in_several_chains"] == 0
+    assert report["most_needed"][0]["chains"] == ["Lidl"]

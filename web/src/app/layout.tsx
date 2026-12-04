@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Price tracker",
-  description: "Grocery price history and drop alerts for Spain, built on Open Prices data.",
+  title: "Open Prices Spain: data quality and coverage",
+  description: "How well crowdsourced grocery prices cover Spain: coverage, gaps and data quality.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

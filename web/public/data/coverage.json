@@ -732,8 +732,7 @@
   "most_needed": [
     {
       "chains": [
-        "Bonpreu",
-        "El Corte Inglés"
+        "Bonpreu"
       ],
       "code": "8410109115543",
       "name": "100% cacao puro natural",
@@ -751,8 +750,7 @@
     },
     {
       "chains": [
-        "Carrefour",
-        "Centro Comercial Carrefour"
+        "Carrefour"
       ],
       "code": "8431876267051",
       "name": "Agua mineral con gas",
@@ -769,10 +767,7 @@
       "observations": 2
     },
     {
-      "chains": [
-        "Avenida Otero Pedrayo",
-        "Mercadona"
-      ],
+      "chains": [],
       "code": "8480000348654",
       "name": "Almendra al natural - Hacendado",
       "needs": 1,
@@ -780,8 +775,7 @@
     },
     {
       "chains": [
-        "Carrefour",
-        "Centro Comercial Carrefour"
+        "Carrefour"
       ],
       "code": "84151087",
       "name": "Amstel",
@@ -853,8 +847,7 @@
     },
     {
       "chains": [
-        "Carrefour",
-        "Centro Social de Mayores Santiago y Zaraiche"
+        "Carrefour"
       ],
       "code": "8431876287363",
       "name": "Boquerones Aove Extra",
@@ -871,9 +864,7 @@
       "observations": 2
     },
     {
-      "chains": [
-        "El Cambio"
-      ],
+      "chains": [],
       "code": "8422584091168",
       "name": "Cacao puro en polvo",
       "needs": 1,
@@ -919,7 +910,7 @@
   ],
   "products": {
     "distinct": 1093,
-    "in_several_chains": 25,
+    "in_several_chains": 13,
     "single_observation": 1010,
     "with_history": 7
   },
