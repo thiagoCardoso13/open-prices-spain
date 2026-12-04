@@ -1,21 +1,24 @@
-# Price tracker
+# Open Prices Spain: data quality and coverage report
 
-Price history and drop alerts for groceries in Spain, built on open crowdsourced data from
-[Open Prices](https://prices.openfoodfacts.org) (Open Food Facts).
+How well does crowdsourced grocery price data cover Spain? This project ingests the Spanish
+records of [Open Prices](https://prices.openfoodfacts.org) (Open Food Facts), flags data quality
+problems, and reports coverage by chain, province, month and product.
 
-> Work in progress. See [docs/PLAN.md](docs/PLAN.md) for the plan and phases.
+> Work in progress. See [docs/PLAN.md](docs/PLAN.md) for the plan, phases and how the idea
+> changed (the repo name `price-tracker` comes from the first idea).
 
-## Why Open Prices and not the supermarket sites
+## Why a coverage report and not a price tracker
 
-The Mercadona web API answers, but its `robots.txt` disallows `/api`, and Carrefour and Lidl
-forbid automated scraping. This project does not scrape any supermarket site. Open Prices is an
-open API meant to be consumed, at the cost of uneven coverage: the app shows how many
-observations back every chart.
+I started with price history and drop alerts for Mercadona, Carrefour and Lidl. The supermarket
+sites do not allow automated scraping (Mercadona's `robots.txt` disallows `/api`), so I switched
+to Open Prices. Measured on 2026-12-03, Spain has 1,220 prices and only 8 products with three or
+more observations, so a price history is not possible. The honest, useful result is a report on
+what the data covers and where it is thin.
 
 ## Layout
 
-- `ingest/`: Python package for ingestion, normalisation and drop detection.
-- `web/`: Next.js app (search, history, chain comparison, alerts).
+- `ingest/`: Python package for parsing, quality flags and coverage metrics.
+- `web/`: Next.js dashboard.
 
 ## Data licence
 

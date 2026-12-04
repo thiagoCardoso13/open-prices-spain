@@ -1,0 +1,4320 @@
+[
+{
+"id": 71563,
+"type": "PRODUCT",
+"product_code": "0000865857686",
+"price": 995.0,
+"currency": "USD",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-04-11",
+"product": {
+"code": "0000865857686",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 193,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "11100",
+"osm_address_city": "San Fernando",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 34014,
+"type": "PRODUCT",
+"product_code": "8435382811449",
+"price": 6.45,
+"currency": null,
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": null,
+"product": {
+"code": "8435382811449",
+"product_name": "Ketchup",
+"product_quantity": 560,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fruits-and-vegetables-based-foods",
+"en:vegetable-based-foods-and-beverages",
+"en:condiments",
+"en:vegetables-based-foods",
+"en:tomatoes-and-their-products",
+"en:sauces",
+"en:tomato-sauces",
+"en:ketchup",
+"en:groceries"
+]
+},
+"location": {
+"id": 1018,
+"osm_name": "Hiperdino",
+"osm_brand": null,
+"osm_tag_value": "charging_station",
+"osm_address_postcode": "35460",
+"osm_address_city": "Gáldar",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 58629,
+"type": "PRODUCT",
+"product_code": "4056489010692",
+"price": 1.99,
+"currency": "ADP",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-12-11",
+"product": {
+"code": "4056489010692",
+"product_name": "Teegetränk Typ Pfirsich",
+"product_quantity": 400,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:beverages"
+]
+},
+"location": {
+"id": 1678,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08398",
+"osm_address_city": "Santa Susanna",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 33998,
+"type": "PRODUCT",
+"product_code": "8480000340245",
+"price": 2.3,
+"currency": null,
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": null,
+"product": {
+"code": "8480000340245",
+"product_name": "Nuez natural pelada",
+"product_quantity": 200,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:seeds",
+"en:nuts-and-their-products",
+"en:nuts",
+"en:shelled-nuts",
+"en:walnuts"
+]
+},
+"location": {
+"id": 825,
+"osm_name": "Mercadona",
+"osm_brand": null,
+"osm_tag_value": "construction",
+"osm_address_postcode": null,
+"osm_address_city": "Palma",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 71562,
+"type": "PRODUCT",
+"product_code": "9789505739738",
+"price": 515.0,
+"currency": "USD",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-04-11",
+"product": {
+"code": "9789505739738",
+"product_name": "Teléfono Inteligente",
+"product_quantity": 0,
+"product_quantity_unit": null,
+"categories_tags": [
+"es:xiaomi"
+]
+},
+"location": {
+"id": 193,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "11100",
+"osm_address_city": "San Fernando",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 34015,
+"type": "PRODUCT",
+"product_code": "8435382811449",
+"price": 5.56,
+"currency": null,
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": null,
+"product": {
+"code": "8435382811449",
+"product_name": "Ketchup",
+"product_quantity": 560,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fruits-and-vegetables-based-foods",
+"en:vegetable-based-foods-and-beverages",
+"en:condiments",
+"en:vegetables-based-foods",
+"en:tomatoes-and-their-products",
+"en:sauces",
+"en:tomato-sauces",
+"en:ketchup",
+"en:groceries"
+]
+},
+"location": {
+"id": 1018,
+"osm_name": "Hiperdino",
+"osm_brand": null,
+"osm_tag_value": "charging_station",
+"osm_address_postcode": "35460",
+"osm_address_city": "Gáldar",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 287869,
+"type": "PRODUCT",
+"product_code": "8410100027463",
+"price": 365.0,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-06-20",
+"product": {
+"code": "8410100027463",
+"product_name": "Chocapic",
+"product_quantity": 625,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:breakfasts",
+"en:cereals-and-potatoes",
+"en:cereals-and-their-products",
+"en:breakfast-cereals",
+"en:chocolate-cereals",
+"en:extruded-cereals",
+"en:chocolate-wheat-shells"
+]
+},
+"location": {
+"id": 6311,
+"osm_name": "Ballenoil",
+"osm_brand": "Ballenoil",
+"osm_tag_value": "fuel",
+"osm_address_postcode": "28939",
+"osm_address_city": "Arroyomolinos",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 266517,
+"type": "CATEGORY",
+"product_code": null,
+"price": 2.49,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:peppers",
+"date": "2026-04-10",
+"product": null,
+"location": {
+"id": 5724,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03550",
+"osm_address_city": "Sant Joan d'Alacant",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 266512,
+"type": "CATEGORY",
+"product_code": null,
+"price": 2.69,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:tomatoes",
+"date": "2026-04-10",
+"product": null,
+"location": {
+"id": 5724,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03550",
+"osm_address_city": "Sant Joan d'Alacant",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 119770,
+"type": "CATEGORY",
+"product_code": null,
+"price": 1.93,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:apples",
+"date": "2025-06-07",
+"product": null,
+"location": {
+"id": 3066,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08100",
+"osm_address_city": "Mollet del Vallès",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 266510,
+"type": "CATEGORY",
+"product_code": null,
+"price": 2.25,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:bananas",
+"date": "2026-04-10",
+"product": null,
+"location": {
+"id": 5724,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03550",
+"osm_address_city": "Sant Joan d'Alacant",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 191641,
+"type": "CATEGORY",
+"product_code": null,
+"price": 3.34,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:turnip",
+"date": "2026-01-16",
+"product": null,
+"location": {
+"id": 4958,
+"osm_name": "Herbolario Navarro",
+"osm_brand": null,
+"osm_tag_value": "herbalist",
+"osm_address_postcode": "46002",
+"osm_address_city": "València",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 289241,
+"type": "CATEGORY",
+"product_code": null,
+"price": 2.69,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:potatoes",
+"date": "2026-01-16",
+"product": null,
+"location": {
+"id": 4958,
+"osm_name": "Herbolario Navarro",
+"osm_brand": null,
+"osm_tag_value": "herbalist",
+"osm_address_postcode": "46002",
+"osm_address_city": "València",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159682,
+"type": "PRODUCT",
+"product_code": "8402001035043",
+"price": 1.0,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-06",
+"product": null,
+"location": {
+"id": 4444,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08029",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 266507,
+"type": "CATEGORY",
+"product_code": null,
+"price": 2.29,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:pears",
+"date": "2026-04-10",
+"product": null,
+"location": {
+"id": 5724,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03550",
+"osm_address_city": "Sant Joan d'Alacant",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 289242,
+"type": "CATEGORY",
+"product_code": null,
+"price": 12.98,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:garlic",
+"date": "2026-01-16",
+"product": null,
+"location": {
+"id": 4958,
+"osm_name": "Herbolario Navarro",
+"osm_brand": null,
+"osm_tag_value": "herbalist",
+"osm_address_postcode": "46002",
+"osm_address_city": "València",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 289667,
+"type": "CATEGORY",
+"product_code": null,
+"price": 3.68,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:sweet-potatoes",
+"date": "2026-01-16",
+"product": null,
+"location": {
+"id": 4958,
+"osm_name": "Herbolario Navarro",
+"osm_brand": null,
+"osm_tag_value": "herbalist",
+"osm_address_postcode": "46002",
+"osm_address_city": "València",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 266433,
+"type": "CATEGORY",
+"product_code": null,
+"price": 3.89,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "UNIT",
+"category_tag": "en:asparagus",
+"date": "2026-04-10",
+"product": null,
+"location": {
+"id": 5724,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03550",
+"osm_address_city": "Sant Joan d'Alacant",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 289235,
+"type": "CATEGORY",
+"product_code": null,
+"price": 3.01,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": "KILOGRAM",
+"category_tag": "en:onions",
+"date": "2026-01-16",
+"product": null,
+"location": {
+"id": 4958,
+"osm_name": "Herbolario Navarro",
+"osm_brand": null,
+"osm_tag_value": "herbalist",
+"osm_address_postcode": "46002",
+"osm_address_city": "València",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 263486,
+"type": "PRODUCT",
+"product_code": "8402001041006",
+"price": 1.2,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-04-10",
+"product": {
+"code": "8402001041006",
+"product_name": "Yogurt natural Bifidus",
+"product_quantity": 125,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:desserts",
+"en:fermented-milk-products",
+"en:dairy-desserts",
+"en:fermented-dairy-desserts",
+"en:yogurts",
+"es:Bifidus probioticos",
+"es:Yogurt-natural",
+"es:Yogurt-natural-hacendado"
+]
+},
+"location": {
+"id": 5657,
+"osm_name": "Mercado Navarra",
+"osm_brand": null,
+"osm_tag_value": "marketplace",
+"osm_address_postcode": "50010",
+"osm_address_city": "Zaragoza",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160749,
+"type": "PRODUCT",
+"product_code": "5013665112150",
+"price": 1.65,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-09",
+"product": {
+"code": "5013665112150",
+"product_name": "",
+"product_quantity": 330,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:plant-based-foods-and-beverages",
+"en:beverages",
+"en:fruit-based-foods-and-beverages",
+"en:non-alcoholic-beverages",
+"en:plant-based-beverages",
+"en:soft-drinks",
+"en:carbonated-drinks",
+"en:flavoured-soft-drinks",
+"en:fruit-based-beverages",
+"en:sodas",
+"en:fruit-sodas",
+"en:sweetened-beverages"
+]
+},
+"location": {
+"id": 4474,
+"osm_name": "Carrefour Express",
+"osm_brand": "Carrefour Express",
+"osm_tag_value": "convenience",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 33354,
+"type": "PRODUCT",
+"product_code": "5038862230612",
+"price": 2.89,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-09-10",
+"product": {
+"code": "5038862230612",
+"product_name": "",
+"product_quantity": 300,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:plant-based-foods-and-beverages",
+"en:beverages",
+"en:fruit-based-foods-and-beverages",
+"en:plant-based-beverages",
+"en:fruit-based-beverages",
+"en:juices-and-nectars",
+"en:fruit-juices",
+"en:multifruit-juices",
+"en:smoothies"
+]
+},
+"location": {
+"id": 975,
+"osm_name": "Carrefour Express",
+"osm_brand": "Carrefour Express",
+"osm_tag_value": "convenience",
+"osm_address_postcode": "18001",
+"osm_address_city": "Granada",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 279913,
+"type": "PRODUCT",
+"product_code": "8422410481828",
+"price": 2.35,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-05-16",
+"product": {
+"code": "8422410481828",
+"product_name": "Musli xocolata",
+"product_quantity": 500,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:breakfasts",
+"en:cereals-and-potatoes",
+"en:cereals-and-their-products",
+"en:breakfast-cereals",
+"en:chocolate-cereals",
+"en:mueslis",
+"en:mueslis-with-chocolate"
+]
+},
+"location": {
+"id": 6139,
+"osm_name": "EsclatOil",
+"osm_brand": null,
+"osm_tag_value": "yes",
+"osm_address_postcode": "17800",
+"osm_address_city": "Olot",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 33811,
+"type": "PRODUCT",
+"product_code": "4014400400007",
+"price": 2.85,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-09-13",
+"product": {
+"code": "4014400400007",
+"product_name": "Toffifee 15er",
+"product_quantity": 125,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:confectioneries"
+]
+},
+"location": {
+"id": 975,
+"osm_name": "Carrefour Express",
+"osm_brand": "Carrefour Express",
+"osm_tag_value": "convenience",
+"osm_address_postcode": "18001",
+"osm_address_city": "Granada",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 93458,
+"type": "PRODUCT",
+"product_code": "8436544370019",
+"price": 4.15,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2018-10-01",
+"product": {
+"code": "8436544370019",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 2581,
+"osm_name": "Glòries",
+"osm_brand": null,
+"osm_tag_value": "mall",
+"osm_address_postcode": "08018",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 31329,
+"type": "PRODUCT",
+"product_code": "8480017233103",
+"price": 0.95,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-08-12",
+"product": {
+"code": "8480017233103",
+"product_name": "Pan de molde 100% integral",
+"product_quantity": 460,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:cereals-and-potatoes",
+"en:cereals-and-their-products",
+"en:breads",
+"en:sliced-breads",
+"en:wholemeal-breads",
+"en:wholemeal-sliced-breads"
+]
+},
+"location": {
+"id": 791,
+"osm_name": "Dia",
+"osm_brand": null,
+"osm_tag_value": "retail",
+"osm_address_postcode": null,
+"osm_address_city": "Galapagar",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 155663,
+"type": "PRODUCT",
+"product_code": "8437000843108",
+"price": 3.35,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-10-28",
+"product": {
+"code": "8437000843108",
+"product_name": "Cuatro quesos",
+"product_quantity": 200,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:sandwiches"
+]
+},
+"location": {
+"id": 4373,
+"osm_name": "Valcarce",
+"osm_brand": "Valcarce",
+"osm_tag_value": "fuel",
+"osm_address_postcode": null,
+"osm_address_city": "San Vicente del Palacio",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 362912,
+"type": "PRODUCT",
+"product_code": "5760466401043",
+"price": 1.99,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-11-14",
+"product": {
+"code": "5760466401043",
+"product_name": "Cottage cheese",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:fermented-milk-products",
+"en:spreads",
+"en:cheeses",
+"en:desserts",
+"en:dairy-desserts",
+"en:salted-spreads",
+"en:fermented-dairy-desserts",
+"en:plain-fermented-dairy-desserts",
+"en:fresh-cheeses",
+"en:cheese-spreads",
+"en:cottage-cheeses",
+"en:plain-cottage-cheeses"
+]
+},
+"location": {
+"id": 7935,
+"osm_name": "Aldi",
+"osm_brand": null,
+"osm_tag_value": "construction",
+"osm_address_postcode": null,
+"osm_address_city": "Zaragoza",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 31479,
+"type": "PRODUCT",
+"product_code": "5449000131843",
+"price": 1.95,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-08-18",
+"product": {
+"code": "5449000131843",
+"product_name": "Coca-Cola Zero",
+"product_quantity": 2000,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:beverages",
+"en:non-alcoholic-beverages",
+"en:soft-drinks",
+"en:artificially-sweetened-beverages",
+"en:carbonated-drinks",
+"en:flavoured-soft-drinks",
+"en:sodas",
+"en:colas",
+"en:carbonated-soft-drinks-without-fruit-juice",
+"en:caffeinated-colas",
+"en:carbonated-soft-drink-without-fruit-juice-without-sugar-and-with-artificial-sweeteners"
+]
+},
+"location": {
+"id": 825,
+"osm_name": "Mercadona",
+"osm_brand": null,
+"osm_tag_value": "construction",
+"osm_address_postcode": null,
+"osm_address_city": "Palma",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 156661,
+"type": "PRODUCT",
+"product_code": "8431876327939",
+"price": 4.49,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-10-31",
+"product": {
+"code": "8431876327939",
+"product_name": "Burgermeat vacuno original",
+"product_quantity": 180,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:meats-and-their-products",
+"en:beef-and-its-products",
+"en:meat-preparations",
+"en:meats",
+"en:fresh-meats",
+"en:beef-preparations",
+"en:fresh-meat-preparations",
+"en:ground-meat-preparations",
+"en:fresh-ground-meat-preparations",
+"en:meat-patties",
+"en:beef-patties"
+]
+},
+"location": {
+"id": 4373,
+"osm_name": "Valcarce",
+"osm_brand": "Valcarce",
+"osm_tag_value": "fuel",
+"osm_address_postcode": null,
+"osm_address_city": "San Vicente del Palacio",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 137323,
+"type": "PRODUCT",
+"product_code": "8437010719127",
+"price": 0.9,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-09-07",
+"product": {
+"code": "8437010719127",
+"product_name": "Pan de pipas",
+"product_quantity": 45,
+"product_quantity_unit": "g",
+"categories_tags": []
+},
+"location": {
+"id": 3968,
+"osm_name": "Polígon industrial de Llevant",
+"osm_brand": null,
+"osm_tag_value": "industrial",
+"osm_address_postcode": null,
+"osm_address_city": "Polinyà",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 218881,
+"type": "PRODUCT",
+"product_code": "8015057003760",
+"price": 1.0,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2026-02-14",
+"product": {
+"code": "8015057003760",
+"product_name": "ñordos",
+"product_quantity": 500,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:cereals-and-potatoes",
+"en:pastas-and-dumplings",
+"en:potatoes-and-their-products",
+"en:gnocchi",
+"en:potato-gnocchi"
+]
+},
+"location": {
+"id": 5257,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08013",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 266529,
+"type": "PRODUCT",
+"product_code": "20074722",
+"price": 5.94,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2026-04-10",
+"product": {
+"code": "20074722",
+"product_name": "Rulo vegetal setas y pimiento",
+"product_quantity": 750,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:meat-alternatives",
+"en:meat-analogues"
+]
+},
+"location": {
+"id": 5724,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03550",
+"osm_address_city": "Sant Joan d'Alacant",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 122894,
+"type": "PRODUCT",
+"product_code": "4056489600725",
+"price": 2.19,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2025-06-29",
+"product": {
+"code": "4056489600725",
+"product_name": "Cafe natural",
+"product_quantity": 250,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:coffees"
+]
+},
+"location": {
+"id": 3277,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08018",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 282511,
+"type": "PRODUCT",
+"product_code": "8480010193183",
+"price": 1.85,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2026-06-09",
+"product": {
+"code": "8480010193183",
+"product_name": "Yogur. Estilo griego Stracciatella",
+"product_quantity": 750,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:desserts",
+"en:fermented-milk-products",
+"en:dairy-desserts",
+"en:fermented-dairy-desserts",
+"en:yogurts",
+"en:greek-style-yogurts"
+]
+},
+"location": {
+"id": 6219,
+"osm_name": "Caprabo",
+"osm_brand": "Caprabo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "17178",
+"osm_address_city": "les Preses",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 100342,
+"type": "PRODUCT",
+"product_code": "8411939181999",
+"price": 2.18,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2025-04-09",
+"product": {
+"code": "8411939181999",
+"product_name": "Sobaos",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:cereals-and-potatoes",
+"en:bakery-products",
+"en:spanish-bakery-products",
+"es:sobao-pasiego"
+]
+},
+"location": {
+"id": 2757,
+"osm_name": "Alcampo",
+"osm_brand": "Alcampo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "34001",
+"osm_address_city": "Palencia",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 293135,
+"type": "PRODUCT",
+"product_code": "8411610006290",
+"price": 1.68,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2026-07-13",
+"product": {
+"code": "8411610006290",
+"product_name": "Horchata de chufa original",
+"product_quantity": 1000,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:plant-based-foods-and-beverages",
+"en:beverages",
+"en:plant-based-foods",
+"en:dairy-substitutes",
+"en:milk-substitutes",
+"en:non-alcoholic-beverages",
+"en:nuts-and-their-products",
+"en:plant-based-beverages",
+"en:plant-based-milk-alternatives",
+"en:nut-based-drinks",
+"en:tigernut-based-drinks",
+"en:horchatas-de-chufa",
+"en:sweetened-beverages"
+]
+},
+"location": {
+"id": 6480,
+"osm_name": "E.Leclerc",
+"osm_brand": "E.Leclerc",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "28340",
+"osm_address_city": "Valdemoro",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160728,
+"type": "PRODUCT",
+"product_code": "2886890003356",
+"price": 3.35,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-09",
+"product": {
+"code": "2886890003356",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4466,
+"osm_name": "BonÀrea",
+"osm_brand": "BonÀrea",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08028",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 339150,
+"type": "PRODUCT",
+"product_code": "210261246001902500190860",
+"price": 29.01,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-03",
+"product": {
+"code": "210261246001902500190860",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 7482,
+"osm_name": "Alcampo",
+"osm_brand": "Alcampo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "38205",
+"osm_address_city": "San Jerónimo",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159494,
+"type": "PRODUCT",
+"product_code": "8435177059940",
+"price": 3.15,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-06",
+"product": {
+"code": "8435177059940",
+"product_name": "Avellanas",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:nuts-and-their-products",
+"en:nuts",
+"en:hazelnuts",
+"en:shelled-nuts",
+"en:shelled-hazelnuts"
+]
+},
+"location": {
+"id": 4445,
+"osm_name": "Alcampo",
+"osm_brand": "Alcampo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08002",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 85570,
+"type": "PRODUCT",
+"product_code": "8410131077130",
+"price": 0.99,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-02-26",
+"product": {
+"code": "8410131077130",
+"product_name": "Thunfisch in Sonnenblumenöl",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:seafood",
+"en:fishes-and-their-products",
+"en:canned-foods",
+"en:fishes",
+"en:canned-seafood",
+"en:canned-fishes"
+]
+},
+"location": {
+"id": 2366,
+"osm_name": "Sqrups!",
+"osm_brand": null,
+"osm_tag_value": "variety_store",
+"osm_address_postcode": "28007",
+"osm_address_city": "Madrid",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 351370,
+"type": "PRODUCT",
+"product_code": "3560071554750",
+"price": 1.56,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-17",
+"product": {
+"code": "3560071554750",
+"product_name": "",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"es:Cepillo de dientes"
+]
+},
+"location": {
+"id": 7655,
+"osm_name": "Carrefour Market",
+"osm_brand": "Carrefour Market",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "36393",
+"osm_address_city": "Baiona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 350823,
+"type": "PRODUCT",
+"product_code": "8480012041314",
+"price": 1.7,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-19",
+"product": {
+"code": "8480012041314",
+"product_name": "Lomo Curado",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 7653,
+"osm_name": "Gadis",
+"osm_brand": "Gadis",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "36370",
+"osm_address_city": "Nigrán",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 123348,
+"type": "PRODUCT",
+"product_code": "8402001026485",
+"price": 2.5,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-06-26",
+"product": {
+"code": "8402001026485",
+"product_name": "Mousse protéica con sabor a chocolate",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:desserts",
+"en:fermented-milk-products",
+"en:dairy-desserts",
+"en:fermented-dairy-desserts",
+"en:entremets-mousses-and-creamy-puddings",
+"en:chocolate-desserts",
+"en:sweet-mousses",
+"en:chocolate-mousses",
+"en:dairy-mousses"
+]
+},
+"location": {
+"id": 3301,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "29630",
+"osm_address_city": "Torrequebrada",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 202268,
+"type": "PRODUCT",
+"product_code": "8480000235626",
+"price": 3.0,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-02-04",
+"product": {
+"code": "8480000235626",
+"product_name": "Emmental",
+"product_quantity": 350,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:fermented-milk-products",
+"en:cheeses",
+"en:cow-cheeses",
+"en:firm-ripened-cheeses",
+"en:hard-cheeses",
+"en:emmentaler",
+"en:french-cheeses"
+]
+},
+"location": {
+"id": 2123,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "28760",
+"osm_address_city": "Tres Cantos",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 27819,
+"type": "PRODUCT",
+"product_code": "8480000124760",
+"price": 0.95,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-06-04",
+"product": {
+"code": "8480000124760",
+"product_name": "Chocolate blanco",
+"product_quantity": 100,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:cocoa-and-its-products",
+"en:chocolates",
+"en:white-chocolates"
+]
+},
+"location": {
+"id": 521,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "24005",
+"osm_address_city": "León",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 371292,
+"type": "PRODUCT",
+"product_code": "8480010371741",
+"price": 1.92,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-12-01",
+"product": {
+"code": "8480010371741",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 8125,
+"osm_name": "Eroski",
+"osm_brand": "Eroski",
+"osm_tag_value": "fuel",
+"osm_address_postcode": "20160",
+"osm_address_city": "Usurbil",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 13730,
+"type": "PRODUCT",
+"product_code": "8413248303895",
+"price": 2.95,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-02-23",
+"product": {
+"code": "8413248303895",
+"product_name": "Cake brownie",
+"product_quantity": 400,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:biscuits-and-cakes",
+"en:cakes",
+"en:chocolate-based-cakes",
+"en:chocolate-cakes",
+"en:brownies"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 13724,
+"type": "PRODUCT",
+"product_code": "8422410082650",
+"price": 1.59,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-02-23",
+"product": {
+"code": "8422410082650",
+"product_name": "Cheddar",
+"product_quantity": 150,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:fermented-milk-products",
+"en:cheeses",
+"en:cow-cheeses",
+"en:cheeses-from-the-united-kingdom",
+"en:cheeses-from-england",
+"en:sliced-cheeses",
+"en:cheddar-cheese"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 142032,
+"type": "PRODUCT",
+"product_code": "8402001026485",
+"price": 2.55,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-09-27",
+"product": {
+"code": "8402001026485",
+"product_name": "Mousse protéica con sabor a chocolate",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:desserts",
+"en:fermented-milk-products",
+"en:dairy-desserts",
+"en:fermented-dairy-desserts",
+"en:entremets-mousses-and-creamy-puddings",
+"en:chocolate-desserts",
+"en:sweet-mousses",
+"en:chocolate-mousses",
+"en:dairy-mousses"
+]
+},
+"location": {
+"id": 4137,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08018",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 350818,
+"type": "PRODUCT",
+"product_code": "8410843032915",
+"price": 1.5,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-19",
+"product": {
+"code": "8410843032915",
+"product_name": "jAMON curado",
+"product_quantity": 80,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:meats-and-their-products",
+"en:pork-and-its-products",
+"en:prepared-meats",
+"en:meats",
+"en:prepared-pork-meats",
+"en:cured-pork-meats",
+"en:hams",
+"en:raw-cured-meats",
+"en:cured-hams",
+"en:dried-hams",
+"en:spanish-meat-products",
+"en:serrano-ham",
+"es:jamon-curado"
+]
+},
+"location": {
+"id": 7653,
+"osm_name": "Gadis",
+"osm_brand": "Gadis",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "36370",
+"osm_address_city": "Nigrán",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 361899,
+"type": "PRODUCT",
+"product_code": "8431876359602",
+"price": 1.05,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-11-11",
+"product": {
+"code": "8431876359602",
+"product_name": "Cacahuetes Sin Sal Añadida",
+"product_quantity": 200,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:nuts-and-their-products",
+"en:nuts",
+"en:peanuts",
+"en:roasted-nuts",
+"en:roasted-peanuts"
+]
+},
+"location": {
+"id": 3713,
+"osm_name": "Carrefour",
+"osm_brand": "Carrefour",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "28760",
+"osm_address_city": "Tres Cantos",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 271498,
+"type": "PRODUCT",
+"product_code": "8423462100040",
+"price": 6.79,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-05-05",
+"product": {
+"code": "8423462100040",
+"product_name": "Huevos bio",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:eggs-and-their-products",
+"en:farming-products",
+"en:eggs"
+]
+},
+"location": {
+"id": 5874,
+"osm_name": "Costco",
+"osm_brand": "Costco",
+"osm_tag_value": "wholesale",
+"osm_address_postcode": "28230",
+"osm_address_city": "Las Rozas de Madrid",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160747,
+"type": "PRODUCT",
+"product_code": "8052575090841",
+"price": 3.89,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-09",
+"product": {
+"code": "8052575090841",
+"product_name": "Crema Di Cacao E Nocciola",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:breakfasts",
+"en:spreads",
+"en:sweet-spreads",
+"fr:pates-a-tartiner",
+"en:chocolate-spreads",
+"en:hazelnut-spreads",
+"en:cocoa-and-hazelnuts-spreads"
+]
+},
+"location": {
+"id": 4474,
+"osm_name": "Carrefour Express",
+"osm_brand": "Carrefour Express",
+"osm_tag_value": "convenience",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 290722,
+"type": "PRODUCT",
+"product_code": "8411929302144",
+"price": 1.28,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-07-02",
+"product": {
+"code": "8411929302144",
+"product_name": "Pan cristal",
+"product_quantity": 120,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:cereals-and-potatoes",
+"en:cereals-and-their-products",
+"en:breads",
+"en:special-breads"
+]
+},
+"location": {
+"id": 6405,
+"osm_name": "Cash Fresh",
+"osm_brand": null,
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "29011",
+"osm_address_city": "Málaga",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 282515,
+"type": "PRODUCT",
+"product_code": "8480010112252",
+"price": 1.2,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-06-09",
+"product": {
+"code": "8480010112252",
+"product_name": "Plumas",
+"product_quantity": 1000,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:cereals-and-potatoes",
+"en:cereals-and-their-products",
+"en:pastas",
+"en:cereal-pastas",
+"en:durum-wheat-pasta",
+"en:durum-wheat-penne"
+]
+},
+"location": {
+"id": 6219,
+"osm_name": "Caprabo",
+"osm_brand": "Caprabo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "17178",
+"osm_address_city": "les Preses",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 185303,
+"type": "PRODUCT",
+"product_code": "3700417300881",
+"price": 6.85,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-01-15",
+"product": {
+"code": "3700417300881",
+"product_name": "Vegetable Gyoza",
+"product_quantity": 600,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:meals",
+"en:pasta-dishes",
+"en:pastas-and-dumplings",
+"en:stuffed-pastas",
+"en:raviolis",
+"en:gyoza"
+]
+},
+"location": {
+"id": 4939,
+"osm_name": "Hiper Asia",
+"osm_brand": null,
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "46007",
+"osm_address_city": "València",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160715,
+"type": "PRODUCT",
+"product_code": "8410376024326",
+"price": 2.39,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8410376024326",
+"product_name": "Digestive Choco",
+"product_quantity": 270,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:biscuits-and-cakes",
+"en:biscuits-and-crackers",
+"en:biscuits",
+"en:chocolate-biscuits",
+"fr:biscuits-edulcores"
+]
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159725,
+"type": "PRODUCT",
+"product_code": "8410109004830",
+"price": 4.14,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-07",
+"product": {
+"code": "8410109004830",
+"product_name": "Chocolate con leche almendras",
+"product_quantity": 150,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:cocoa-and-its-products",
+"en:chocolates",
+"en:milk-chocolates"
+]
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 119676,
+"type": "PRODUCT",
+"product_code": "8422410177448",
+"price": 0.79,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-06-05",
+"product": {
+"code": "8422410177448",
+"product_name": "Legumbre cocida (lentejas)",
+"product_quantity": 570,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:legumes-and-their-products",
+"en:legumes",
+"en:seeds",
+"en:canned-foods",
+"en:legume-seeds",
+"en:canned-plant-based-foods",
+"en:pulses",
+"en:lentils",
+"en:canned-legumes",
+"en:canned-lentils"
+]
+},
+"location": {
+"id": 3066,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08100",
+"osm_address_city": "Mollet del Vallès",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159716,
+"type": "PRODUCT",
+"product_code": "8431876290257",
+"price": 2.39,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-07",
+"product": {
+"code": "8431876290257",
+"product_name": "Fruta para llevar",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 17214,
+"type": "PRODUCT",
+"product_code": "5449000017376",
+"price": 1.75,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-03-26",
+"product": {
+"code": "5449000017376",
+"product_name": "Nestea limón",
+"product_quantity": 1500,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:plant-based-foods-and-beverages",
+"en:beverages",
+"en:non-alcoholic-beverages",
+"en:hot-beverages",
+"en:plant-based-beverages",
+"en:soft-drinks",
+"en:artificially-sweetened-beverages",
+"en:carbonated-drinks",
+"en:flavoured-soft-drinks",
+"en:teas",
+"en:sodas",
+"en:tea-based-beverages",
+"en:iced-teas",
+"en:lemon-flavored-iced-teas",
+"en:sweetened-beverages"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160716,
+"type": "PRODUCT",
+"product_code": "8434165646155",
+"price": 2.35,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8434165646155",
+"product_name": "Galletas maria 0% azúcares",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:biscuits-and-cakes",
+"en:biscuits-and-crackers",
+"en:biscuits",
+"en:wafers"
+]
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 356771,
+"type": "PRODUCT",
+"product_code": "8431876242218",
+"price": 1.6,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-31",
+"product": {
+"code": "8431876242218",
+"product_name": "",
+"product_quantity": 1000,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fruits-and-vegetables-based-foods",
+"en:meals",
+"en:soups",
+"en:vegetable-soups",
+"en:cold-soups",
+"en:gazpacho"
+]
+},
+"location": {
+"id": 7745,
+"osm_name": "Centro Social de Mayores Santiago y Zaraiche",
+"osm_brand": null,
+"osm_tag_value": "community_centre",
+"osm_address_postcode": "30008",
+"osm_address_city": "Murcia",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 350815,
+"type": "PRODUCT",
+"product_code": "8411024410133",
+"price": 0.35,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-19",
+"product": {
+"code": "8411024410133",
+"product_name": "Yogur sabor vainilla",
+"product_quantity": 125,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:desserts",
+"en:fermented-milk-products",
+"en:dairy-desserts",
+"en:fermented-dairy-desserts",
+"en:yogurts",
+"en:vanilla-yogurt"
+]
+},
+"location": {
+"id": 7653,
+"osm_name": "Gadis",
+"osm_brand": "Gadis",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "36370",
+"osm_address_city": "Nigrán",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 161964,
+"type": "PRODUCT",
+"product_code": "8431876366266",
+"price": 3.25,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8431876366266",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 282505,
+"type": "PRODUCT",
+"product_code": "8480010245424",
+"price": 1.35,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2026-06-09",
+"product": {
+"code": "8480010245424",
+"product_name": null,
+"product_quantity": 100,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:cocoa-and-its-products",
+"en:chocolates",
+"en:chocolates-with-sweeteners",
+"en:dark-chocolates",
+"en:dark-chocolates-with-sweeteners"
+]
+},
+"location": {
+"id": 6219,
+"osm_name": "Caprabo",
+"osm_brand": "Caprabo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "17178",
+"osm_address_city": "les Preses",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160690,
+"type": "PRODUCT",
+"product_code": "8445290926029",
+"price": 1.49,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8445290926029",
+"product_name": "Turrón extrafino con relleno de galleta Filipinos",
+"product_quantity": 84,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:cocoa-and-its-products",
+"en:chocolates",
+"en:milk-chocolates",
+"en:filled-chocolates",
+"en:filled-milk-chocolates"
+]
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 14481,
+"type": "PRODUCT",
+"product_code": "2504347006162",
+"price": 5.2,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-03-02",
+"product": {
+"code": "2504347006162",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 33359,
+"type": "PRODUCT",
+"product_code": "8410283303750",
+"price": 0.95,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-09-10",
+"product": {
+"code": "8410283303750",
+"product_name": "LA CASERA TINTO V. LIMON 33cl",
+"product_quantity": 330,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:beverages",
+"en:alcoholic-beverages",
+"en:premixed-alcoholic-beverages",
+"en:wine-based-alcoholic-beverages"
+]
+},
+"location": {
+"id": 975,
+"osm_name": "Carrefour Express",
+"osm_brand": "Carrefour Express",
+"osm_tag_value": "convenience",
+"osm_address_postcode": "18001",
+"osm_address_city": "Granada",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 355902,
+"type": "PRODUCT",
+"product_code": "8431876267051",
+"price": 0.41,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-27",
+"product": {
+"code": "8431876267051",
+"product_name": "Agua mineral con gas",
+"product_quantity": 1500,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:beverages",
+"en:waters",
+"en:carbonated-drinks",
+"en:spring-waters",
+"en:mineral-waters",
+"en:carbonated-waters"
+]
+},
+"location": {
+"id": 7746,
+"osm_name": "Centro Comercial Carrefour",
+"osm_brand": null,
+"osm_tag_value": "mall",
+"osm_address_postcode": "30203",
+"osm_address_city": "Cartagena",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 266501,
+"type": "PRODUCT",
+"product_code": "20177218",
+"price": 2.99,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-04-10",
+"product": {
+"code": "20177218",
+"product_name": "Chocolat 70% caramel",
+"product_quantity": 125,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:cocoa-and-its-products",
+"en:chocolates",
+"en:chocolate-bars",
+"en:dark-chocolates",
+"en:caramel-chocolates",
+"en:dark-chocolate-bars",
+"en:dark-chocolate-bars-with-70-cocoa-or-more",
+"en:dark-chocolate-with-caramel"
+]
+},
+"location": {
+"id": 5724,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03550",
+"osm_address_city": "Sant Joan d'Alacant",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 93316,
+"type": "PRODUCT",
+"product_code": "0028295475044",
+"price": 15.95,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2017-07-01",
+"product": {
+"code": "0028295475044",
+"product_name": "Udry drying rack with mat",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:dish-drying-mats",
+"en:dish-drying-racks"
+]
+},
+"location": {
+"id": 2581,
+"osm_name": "Glòries",
+"osm_brand": null,
+"osm_tag_value": "mall",
+"osm_address_postcode": "08018",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 161953,
+"type": "PRODUCT",
+"product_code": "8410069010049",
+"price": 2.83,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8410069010049",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4459,
+"osm_name": "Alcampo",
+"osm_brand": null,
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08904",
+"osm_address_city": "l'Hospitalet de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 72068,
+"type": "PRODUCT",
+"product_code": "8480017240804",
+"price": 1.09,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-01-20",
+"product": {
+"code": "8480017240804",
+"product_name": "Leche fresca entera",
+"product_quantity": 1000,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:dairies",
+"en:milks-liquid-and-powder",
+"en:milks",
+"en:homogenized-milks",
+"en:pasteurised-products",
+"en:uht-milks",
+"en:whole-milks"
+]
+},
+"location": {
+"id": 1955,
+"osm_name": "DIA&GO",
+"osm_brand": null,
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "28016",
+"osm_address_city": "Madrid",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 338509,
+"type": "PRODUCT",
+"product_code": "8480000033628",
+"price": 5.95,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-02",
+"product": {
+"code": "8480000033628",
+"product_name": "Zumo de naranja",
+"product_quantity": 1000,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:plant-based-foods-and-beverages",
+"en:beverages",
+"en:fruit-based-foods-and-beverages",
+"en:plant-based-beverages",
+"en:fruit-based-beverages",
+"en:juices-and-nectars",
+"en:fruit-juices",
+"en:orange-juices",
+"en:squeezed-fruit-juices",
+"en:orange-juices-home-made",
+"en:squeezed-orange-juices"
+]
+},
+"location": {
+"id": 7466,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "28003",
+"osm_address_city": "Madrid",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 266519,
+"type": "PRODUCT",
+"product_code": "4056489470847",
+"price": 0.97,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-04-10",
+"product": {
+"code": "4056489470847",
+"product_name": "Tomato Ketchup",
+"product_quantity": 500,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fruits-and-vegetables-based-foods",
+"en:vegetable-based-foods-and-beverages",
+"en:condiments",
+"en:vegetables-based-foods",
+"en:tomatoes-and-their-products",
+"en:sauces",
+"en:tomato-sauces",
+"en:ketchup"
+]
+},
+"location": {
+"id": 5724,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03550",
+"osm_address_city": "Sant Joan d'Alacant",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 3323,
+"type": "PRODUCT",
+"product_code": "8410660101016",
+"price": 7.89,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-01-25",
+"product": {
+"code": "8410660101016",
+"product_name": "Aceite de Oliva 0,4º",
+"product_quantity": 1000,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fats",
+"en:olive-tree-products",
+"en:vegetable-fats",
+"en:vegetable-oils",
+"en:olive-oils"
+]
+},
+"location": {
+"id": 67,
+"osm_name": "Lupa",
+"osm_brand": "Lupa",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "09554",
+"osm_address_city": "Villarcayo",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 14490,
+"type": "PRODUCT",
+"product_code": "8422410551736",
+"price": 2.79,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-03-02",
+"product": {
+"code": "8422410551736",
+"product_name": "Pizza fresca 4 formatges",
+"product_quantity": 400,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:meals",
+"en:pizzas-pies-and-quiches",
+"en:pizzas",
+"en:vegetarian-pizzas",
+"en:cheese-pizzas",
+"en:four-cheese-pizza"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 371536,
+"type": "PRODUCT",
+"product_code": "4056489636601",
+"price": 1.05,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-12-03",
+"product": {
+"code": "4056489636601",
+"product_name": "Leche De Almendras",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:dairy-substitutes",
+"en:milk-substitutes",
+"it:Bevanda di mandorla"
+]
+},
+"location": {
+"id": 8135,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "20120",
+"osm_address_city": "Hernani",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160746,
+"type": "PRODUCT",
+"product_code": "8430175860918",
+"price": 3.05,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-09",
+"product": {
+"code": "8430175860918",
+"product_name": "Pistachos",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4474,
+"osm_name": "Carrefour Express",
+"osm_brand": "Carrefour Express",
+"osm_tag_value": "convenience",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 161949,
+"type": "PRODUCT",
+"product_code": "8410069010056",
+"price": 3.14,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8410069010056",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4459,
+"osm_name": "Alcampo",
+"osm_brand": null,
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08904",
+"osm_address_city": "l'Hospitalet de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 166470,
+"type": "PRODUCT",
+"product_code": "8410000808940",
+"price": 2.89,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8410000808940",
+"product_name": "Galletas Digestive con chocolate con leche",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:biscuits-and-cakes",
+"en:biscuits-and-crackers",
+"en:biscuits",
+"en:chocolate-biscuits",
+"en:chocolate-covered-biscuits",
+"en:digestives-covered-with-chocolate"
+]
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 350819,
+"type": "PRODUCT",
+"product_code": "8480012042410",
+"price": 1.77,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-19",
+"product": {
+"code": "8480012042410",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 7653,
+"osm_name": "Gadis",
+"osm_brand": "Gadis",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "36370",
+"osm_address_city": "Nigrán",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 282543,
+"type": "PRODUCT",
+"product_code": "8424395141162",
+"price": 2.39,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-06-09",
+"product": {
+"code": "8424395141162",
+"product_name": "Fageda desnatat",
+"product_quantity": 500,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:fermented-milk-products",
+"en:desserts",
+"en:dairy-desserts",
+"en:fermented-dairy-desserts",
+"en:yogurts",
+"en:plain-fermented-dairy-desserts",
+"en:plain-yogurts"
+]
+},
+"location": {
+"id": 6223,
+"osm_name": "Novavenda",
+"osm_brand": null,
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "17006",
+"osm_address_city": "Girona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 13749,
+"type": "PRODUCT",
+"product_code": "8000500082379",
+"price": 6.89,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-02-23",
+"product": {
+"code": "8000500082379",
+"product_name": "Nutella",
+"product_quantity": 1000,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:breakfasts",
+"en:spreads",
+"en:sweet-spreads",
+"en:festive-foods",
+"en:christmas-foods-and-drinks",
+"fr:pates-a-tartiner",
+"en:hazelnut-spreads",
+"en:chocolate-spreads",
+"en:cocoa-and-hazelnuts-spreads"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 26361,
+"type": "PRODUCT",
+"product_code": "8006540876480",
+"price": 4.99,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-05-18",
+"product": {
+"code": "8006540876480",
+"product_name": "Champú Purificante Nutri Pro-V",
+"product_quantity": 400,
+"product_quantity_unit": null,
+"categories_tags": [
+"es:champus"
+]
+},
+"location": {
+"id": 324,
+"osm_name": "Ahorramás",
+"osm_brand": "Ahorramás",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "28903",
+"osm_address_city": "Getafe",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159921,
+"type": "PRODUCT",
+"product_code": "3504182920011",
+"price": 1.0,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-07",
+"product": {
+"code": "3504182920011",
+"product_name": "Tomates Gourmet",
+"product_quantity": 250,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fruits-and-vegetables-based-foods",
+"en:vegetable-based-foods-and-beverages",
+"en:vegetables-based-foods",
+"en:fresh-foods",
+"en:tomatoes-and-their-products",
+"en:vegetables",
+"en:fresh-plant-based-foods",
+"en:tomatoes",
+"en:fresh-vegetables",
+"en:cherry-tomatoes",
+"en:fresh-tomatoes"
+]
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 315994,
+"type": "PRODUCT",
+"product_code": "8711000357613",
+"price": 4.19,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-08-22",
+"product": {
+"code": "8711000357613",
+"product_name": "Capsulas Café L'or  Colômbia",
+"product_quantity": 52,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:plant-based-foods-and-beverages",
+"en:beverages",
+"en:plant-based-foods",
+"en:hot-beverages",
+"en:beverage-preparations",
+"en:coffees",
+"en:capsules",
+"en:coffee-capsules"
+]
+},
+"location": {
+"id": 6909,
+"osm_name": "Carrefour",
+"osm_brand": "Carrefour",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "28943",
+"osm_address_city": "Fuenlabrada",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 13740,
+"type": "PRODUCT",
+"product_code": "8410762220646",
+"price": 3.19,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-02-23",
+"product": {
+"code": "8410762220646",
+"product_name": "Pizza fresca jamón serrano",
+"product_quantity": 390,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:meats-and-their-products",
+"en:meals",
+"en:meals-with-meat",
+"en:pizzas-pies-and-quiches",
+"en:pizzas",
+"en:meals-with-pork",
+"en:pizzas-with-meat",
+"en:pizza-with-ham-and-cheese"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 13726,
+"type": "PRODUCT",
+"product_code": "8422410120758",
+"price": 1.3,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-02-23",
+"product": {
+"code": "8422410120758",
+"product_name": "Galletas rellenas de chocolate XXL",
+"product_quantity": 500,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:biscuits-and-cakes",
+"en:biscuits-and-crackers",
+"en:biscuits",
+"en:chocolate-biscuits",
+"en:filled-biscuits"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160738,
+"type": "PRODUCT",
+"product_code": "5013665116417",
+"price": 1.52,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-09",
+"product": {
+"code": "5013665116417",
+"product_name": "Organic Cola",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:beverages",
+"en:non-alcoholic-beverages",
+"en:soft-drinks",
+"en:carbonated-drinks",
+"en:flavoured-soft-drinks",
+"en:sodas",
+"en:colas",
+"en:sweetened-beverages"
+]
+},
+"location": {
+"id": 4474,
+"osm_name": "Carrefour Express",
+"osm_brand": "Carrefour Express",
+"osm_tag_value": "convenience",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 281352,
+"type": "PRODUCT",
+"product_code": "4056489206842",
+"price": 1.59,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-06-06",
+"product": {
+"code": "4056489206842",
+"product_name": "kichererbsennudeln",
+"product_quantity": 250,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:pastas-and-dumplings",
+"en:specific-products",
+"en:pastas",
+"en:products-for-specific-diets",
+"en:products-without-gluten",
+"en:noodles",
+"en:gluten-free-pasta",
+"es:pasta-de-garbanzos"
+]
+},
+"location": {
+"id": 6148,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "17800",
+"osm_address_city": "Olot",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160683,
+"type": "PRODUCT",
+"product_code": "8008698007389",
+"price": 3.05,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8008698007389",
+"product_name": "MAESTRO CEREALE - Pain aux céréales tranché",
+"product_quantity": 300,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:cereals-and-potatoes",
+"en:specific-products",
+"en:cereals-and-their-products",
+"en:products-for-specific-diets",
+"en:breads",
+"en:products-without-gluten",
+"en:gluten-free-breads",
+"en:sliced-breads",
+"en:Bakkerij",
+"en:Brood",
+"en:Glutenvrij brood",
+"en:pain de mie"
+]
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 222908,
+"type": "PRODUCT",
+"product_code": "3155250351178",
+"price": 2.95,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-02-15",
+"product": {
+"code": "3155250351178",
+"product_name": "La crème fraiche Nata líquida fresca extracremosa",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:fermented-milk-products",
+"en:creams",
+"en:fermented-creams"
+]
+},
+"location": {
+"id": 5300,
+"osm_name": "Carrefour Market",
+"osm_brand": "Carrefour Market",
+"osm_tag_value": "convenience",
+"osm_address_postcode": "28038",
+"osm_address_city": "Madrid",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 162320,
+"type": "PRODUCT",
+"product_code": "0796020000440",
+"price": 15.91,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-06",
+"product": {
+"code": "0796020000440",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4445,
+"osm_name": "Alcampo",
+"osm_brand": "Alcampo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08002",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 2500,
+"type": "PRODUCT",
+"product_code": "8422410812417",
+"price": 1.85,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-01-15",
+"product": {
+"code": "8422410812417",
+"product_name": "Bacon Ahumado",
+"product_quantity": 200,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:meats-and-their-products",
+"en:pork-and-its-products",
+"en:prepared-meats",
+"en:prepared-pork-meats",
+"en:cured-pork-meats",
+"en:raw-cured-meats",
+"en:bacon",
+"es:Bacon ahumado"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 287263,
+"type": "PRODUCT",
+"product_code": "4068263052323",
+"price": 0.75,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2026-06-17",
+"product": {
+"code": "4068263052323",
+"product_name": "Flocs de civada",
+"product_quantity": 500,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:breakfasts",
+"en:cereals-and-potatoes",
+"en:cereals-and-their-products",
+"en:breakfast-cereals",
+"en:flakes",
+"en:cereal-flakes",
+"en:extruded-flakes",
+"en:rolled-flakes",
+"en:rolled-oats",
+"ca:Copos de avena"
+]
+},
+"location": {
+"id": 6288,
+"osm_name": "ALDI",
+"osm_brand": "ALDI",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "17800",
+"osm_address_city": "Olot",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 169294,
+"type": "PRODUCT",
+"product_code": "8480000561695",
+"price": 2.29,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-12-02",
+"product": {
+"code": "8480000561695",
+"product_name": "Pechuga pollo braseada finas lonchas",
+"product_quantity": 200,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:meats-and-their-products",
+"en:prepared-meats",
+"en:cooked-charcuterie",
+"en:chicken-and-its-products",
+"en:prepared-poultry-meats",
+"en:poultry-hams",
+"en:prepared-chicken-meats",
+"en:cooked-chicken-breast-slices"
+]
+},
+"location": {
+"id": 4675,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "33510",
+"osm_address_city": "La Pola Siero",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 93467,
+"type": "PRODUCT",
+"product_code": "8435064524438",
+"price": 11.9,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2018-10-01",
+"product": {
+"code": "8435064524438",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 2581,
+"osm_name": "Glòries",
+"osm_brand": null,
+"osm_tag_value": "mall",
+"osm_address_postcode": "08018",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 33357,
+"type": "PRODUCT",
+"product_code": "8431876242195",
+"price": 1.99,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-09-10",
+"product": {
+"code": "8431876242195",
+"product_name": "Salsa de tomate de la abuela",
+"product_quantity": 300,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fruits-and-vegetables-based-foods",
+"en:vegetable-based-foods-and-beverages",
+"en:condiments",
+"en:vegetables-based-foods",
+"en:tomatoes-and-their-products",
+"en:sauces",
+"en:meal-sauces",
+"en:tomato-sauces",
+"en:fried-tomato-sauces"
+]
+},
+"location": {
+"id": 975,
+"osm_name": "Carrefour Express",
+"osm_brand": "Carrefour Express",
+"osm_tag_value": "convenience",
+"osm_address_postcode": "18001",
+"osm_address_city": "Granada",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 349143,
+"type": "PRODUCT",
+"product_code": "4056489873013",
+"price": 3.49,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-10-17",
+"product": {
+"code": "4056489873013",
+"product_name": "Quemagrasas Forte",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:dietary-supplements"
+]
+},
+"location": {
+"id": 7635,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "28002",
+"osm_address_city": "Madrid",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 13722,
+"type": "PRODUCT",
+"product_code": "8422410430352",
+"price": 1.54,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-02-23",
+"product": {
+"code": "8422410430352",
+"product_name": "Emmental",
+"product_quantity": 150,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:fermented-milk-products",
+"en:cheeses",
+"en:cow-cheeses",
+"en:hard-cheeses",
+"en:emmentaler"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159481,
+"type": "PRODUCT",
+"product_code": "8435177077623",
+"price": 3.49,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-06",
+"product": {
+"code": "8435177077623",
+"product_name": "Uva Rosada con semillas",
+"product_quantity": 500,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fruits-and-vegetables-based-foods",
+"en:fruits-based-foods",
+"en:fruits",
+"en:grapes"
+]
+},
+"location": {
+"id": 4445,
+"osm_name": "Alcampo",
+"osm_brand": "Alcampo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08002",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160689,
+"type": "PRODUCT",
+"product_code": "8410109100655",
+"price": 6.09,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8410109100655",
+"product_name": "Chocolate con leche y almendras Valor",
+"product_quantity": 300,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:cocoa-and-its-products",
+"en:chocolates",
+"en:milk-chocolates",
+"en:chocolates-with-almonds",
+"en:milk-chocolates-with-almonds"
+]
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 39727,
+"type": "PRODUCT",
+"product_code": "8422584091168",
+"price": 5.82,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-09-28",
+"product": {
+"code": "8422584091168",
+"product_name": "Cacao puro en polvo",
+"product_quantity": 250,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:cocoa-and-its-products",
+"en:cocoa-and-chocolate-powders",
+"en:cocoa-powders"
+]
+},
+"location": {
+"id": 1151,
+"osm_name": "El Cambio",
+"osm_brand": null,
+"osm_tag_value": "convenience",
+"osm_address_postcode": "29008",
+"osm_address_city": "Málaga",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159724,
+"type": "PRODUCT",
+"product_code": "8410109100785",
+"price": 4.99,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-07",
+"product": {
+"code": "8410109100785",
+"product_name": "Chocolate con puro almendras mediterraneas enteras",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:cocoa-and-its-products",
+"en:chocolates",
+"en:chocolates-with-sweeteners",
+"en:dark-chocolates",
+"en:chocolates-with-almonds",
+"en:dark-chocolates-with-sweeteners",
+"en:dark-chocolates-with-almonds"
+]
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 258860,
+"type": "PRODUCT",
+"product_code": "8411831004327",
+"price": 1.75,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-04-03",
+"product": {
+"code": "8411831004327",
+"product_name": "Sirope Chocolate",
+"product_quantity": 300,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:syrups"
+]
+},
+"location": {
+"id": 177,
+"osm_name": "Mi Alcampo",
+"osm_brand": null,
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 232579,
+"type": "PRODUCT",
+"product_code": "8437014376906",
+"price": 1.99,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-02-25",
+"product": {
+"code": "8437014376906",
+"product_name": "Crujiente muesli sin azúcares añadidos",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:breakfasts",
+"en:cereals-and-potatoes",
+"en:cereals-and-their-products",
+"en:breakfast-cereals",
+"en:mueslis"
+]
+},
+"location": {
+"id": 1394,
+"osm_name": "Consum",
+"osm_brand": "Consum",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "46018",
+"osm_address_city": "València",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 17212,
+"type": "PRODUCT",
+"product_code": "5449000136336",
+"price": 4.0,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-03-26",
+"product": {
+"code": "5449000136336",
+"product_name": "Pack Coca-Cola Zero azúcar",
+"product_quantity": 4000,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:beverages",
+"en:non-alcoholic-beverages",
+"en:soft-drinks",
+"en:artificially-sweetened-beverages",
+"en:carbonated-drinks",
+"en:flavoured-soft-drinks",
+"en:diet-beverages",
+"en:sodas",
+"en:colas",
+"en:diet-sodas",
+"en:diet-cola-soft-drink"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 93459,
+"type": "PRODUCT",
+"product_code": "8436544370026",
+"price": 4.15,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2018-10-01",
+"product": {
+"code": "8436544370026",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 2581,
+"osm_name": "Glòries",
+"osm_brand": null,
+"osm_tag_value": "mall",
+"osm_address_postcode": "08018",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 260875,
+"type": "PRODUCT",
+"product_code": "8402001029448",
+"price": 1.5,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-04-04",
+"product": {
+"code": "8402001029448",
+"product_name": "",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:meats-and-their-products",
+"en:prepared-meats",
+"fr:charcuteries-cuites",
+"en:mortadella"
+]
+},
+"location": {
+"id": 5621,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "38430",
+"osm_address_city": "La Mancha",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 371296,
+"type": "PRODUCT",
+"product_code": "3474764016206",
+"price": 1.69,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-12-01",
+"product": {
+"code": "3474764016206",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 8125,
+"osm_name": "Eroski",
+"osm_brand": "Eroski",
+"osm_tag_value": "fuel",
+"osm_address_postcode": "20160",
+"osm_address_city": "Usurbil",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160670,
+"type": "PRODUCT",
+"product_code": "8431876367201",
+"price": 2.35,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8431876367201",
+"product_name": "turrón carrotcake",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 46208,
+"type": "PRODUCT",
+"product_code": "20354961",
+"price": 0.95,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-11-20",
+"product": {
+"code": "20354961",
+"product_name": "Tomate triturado",
+"product_quantity": 800,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fruits-and-vegetables-based-foods",
+"en:vegetable-based-foods-and-beverages",
+"en:condiments",
+"en:vegetables-based-foods",
+"en:tomatoes-and-their-products",
+"en:sauces",
+"en:tomato-sauces",
+"en:tomato-purees"
+]
+},
+"location": {
+"id": 1521,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "09200",
+"osm_address_city": "Miranda de Ebro",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 278174,
+"type": "PRODUCT",
+"product_code": "5411188131380",
+"price": 2.29,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-05-27",
+"product": {
+"code": "5411188131380",
+"product_name": "Alpro Fermentiertes Kokosnussprodukt, Natur, Absolutely 350g",
+"product_quantity": 350,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:fermented-foods",
+"en:desserts",
+"en:fruit-based-foods-and-beverages",
+"en:fruits-and-vegetables-based-foods",
+"en:dairy-substitutes",
+"en:fruit-based-foods",
+"en:vegan-products",
+"en:non-dairy-desserts",
+"en:non-dairy-fermented-foods",
+"en:non-dairy-yogurts",
+"en:coconuts-and-their-products",
+"en:coconutmilk-yogurts",
+"en:pflanzliche-lebensmittel-und-getränke"
+]
+},
+"location": {
+"id": 6096,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03005",
+"osm_address_city": "Alacant / Alicante",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 371297,
+"type": "PRODUCT",
+"product_code": "8480010113792",
+"price": 1.8,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-12-01",
+"product": {
+"code": "8480010113792",
+"product_name": "Patatas Fritas Estilo Caseras",
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:snacks",
+"en:cereals-and-potatoes",
+"en:salty-snacks",
+"en:appetizers",
+"en:chips-and-fries",
+"en:potatoes-and-their-products",
+"en:crisps",
+"en:salty-snacks-made-from-potato",
+"en:potato-crisps"
+]
+},
+"location": {
+"id": 8125,
+"osm_name": "Eroski",
+"osm_brand": "Eroski",
+"osm_tag_value": "fuel",
+"osm_address_postcode": "20160",
+"osm_address_city": "Usurbil",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 160671,
+"type": "PRODUCT",
+"product_code": "8431487603064",
+"price": 1.99,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-08",
+"product": {
+"code": "8431487603064",
+"product_name": null,
+"product_quantity": null,
+"product_quantity_unit": null,
+"categories_tags": []
+},
+"location": {
+"id": 4455,
+"osm_name": "Supeco",
+"osm_brand": "Supeco",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08014",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 266440,
+"type": "PRODUCT",
+"product_code": "20213114",
+"price": 1.79,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-04-10",
+"product": {
+"code": "20213114",
+"product_name": "Канелони",
+"product_quantity": 250,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:cereals-and-potatoes",
+"en:cereals-and-their-products",
+"en:meals",
+"en:pastas-and-dumplings",
+"en:pasta-dishes",
+"en:pastas",
+"en:cereal-pastas",
+"en:stuffed-pastas",
+"en:cannelloni",
+"en:durum-wheat-pasta",
+"en:dry-pastas"
+]
+},
+"location": {
+"id": 5724,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03550",
+"osm_address_city": "Sant Joan d'Alacant",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 185296,
+"type": "PRODUCT",
+"product_code": "6943487723052",
+"price": 4.2,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-01-15",
+"product": {
+"code": "6943487723052",
+"product_name": "Anchois Grenadier Frits",
+"product_quantity": 184,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:seafood",
+"en:fishes-and-their-products",
+"en:canned-foods",
+"en:fishes",
+"en:fatty-fishes",
+"en:canned-fishes",
+"en:anchovy"
+]
+},
+"location": {
+"id": 4939,
+"osm_name": "Hiper Asia",
+"osm_brand": null,
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "46007",
+"osm_address_city": "València",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 210938,
+"type": "PRODUCT",
+"product_code": "8437017636267",
+"price": 1.61,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2026-02-09",
+"product": {
+"code": "8437017636267",
+"product_name": "Yogurt & frambuesa",
+"product_quantity": 100,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:dairies",
+"en:fermented-foods",
+"en:desserts",
+"en:fermented-milk-products",
+"en:dairy-desserts",
+"en:fermented-dairy-desserts",
+"en:yogurts",
+"en:fermented-dairy-desserts-with-fruits",
+"en:fruit-yogurts"
+]
+},
+"location": {
+"id": 5210,
+"osm_name": "Alcampo",
+"osm_brand": "Alcampo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "15009",
+"osm_address_city": "A Coruña",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159515,
+"type": "PRODUCT",
+"product_code": "8437017641148",
+"price": 1.59,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-07",
+"product": {
+"code": "8437017641148",
+"product_name": "Choco Bread",
+"product_quantity": 60,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:snacks",
+"en:cereals-and-potatoes",
+"en:sweet-snacks",
+"en:biscuits-and-cakes",
+"en:cereals-and-their-products",
+"en:festive-foods",
+"en:breads",
+"en:sweet-pastries-and-pies",
+"en:pastries",
+"en:viennoiseries",
+"en:brioches",
+"en:panettone"
+]
+},
+"location": {
+"id": 4447,
+"osm_name": "Esclat",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "17003",
+"osm_address_city": "Girona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 69190,
+"type": "PRODUCT",
+"product_code": "4056489983507",
+"price": 1.99,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-01-19",
+"product": {
+"code": "4056489983507",
+"product_name": "High Protein Wraps",
+"product_quantity": 320,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:cereals-and-potatoes",
+"en:cereals-and-their-products",
+"en:breads",
+"en:sandwiches",
+"en:flatbreads",
+"en:wraps",
+"en:piadina",
+"en:tortilla-trigo"
+]
+},
+"location": {
+"id": 1965,
+"osm_name": "Lidl",
+"osm_brand": "Lidl",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "28400",
+"osm_address_city": "Collado Villalba",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 17216,
+"type": "PRODUCT",
+"product_code": "8422410341139",
+"price": 0.95,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2024-03-26",
+"product": {
+"code": "8422410341139",
+"product_name": "Croissants amb cacau",
+"product_quantity": 150,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:sweet-pastries-and-pies",
+"en:viennoiseries",
+"en:laminated-dough-pastries",
+"en:chocolate-croissant",
+"en:croissants"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 115596,
+"type": "PRODUCT",
+"product_code": "3274664167806",
+"price": 4.59,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-05-18",
+"product": {
+"code": "3274664167806",
+"product_name": "Helado vainilla y chocolate- caramelo",
+"product_quantity": 340,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:desserts",
+"en:frozen-foods",
+"en:frozen-desserts",
+"en:ice-creams-and-sorbets",
+"en:frozen-sticks",
+"en:ice-creams",
+"en:ice-cream-bars",
+"en:coated-ice-cream-bars",
+"en:ice-cream-bars-coated-with-chocolate"
+]
+},
+"location": {
+"id": 177,
+"osm_name": "Mi Alcampo",
+"osm_brand": null,
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159594,
+"type": "PRODUCT",
+"product_code": "8410376024999",
+"price": 1.82,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-06",
+"product": {
+"code": "8410376024999",
+"product_name": "Galleta Maria integral",
+"product_quantity": 800,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:snacks",
+"en:sweet-snacks",
+"en:biscuits-and-cakes",
+"en:biscuits-and-crackers",
+"en:biscuits",
+"en:dry-biscuits"
+]
+},
+"location": {
+"id": 4445,
+"osm_name": "Alcampo",
+"osm_brand": "Alcampo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08002",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 159600,
+"type": "PRODUCT",
+"product_code": "8410221110150",
+"price": 15.2,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-11-06",
+"product": {
+"code": "8410221110150",
+"product_name": "ORIGINAL",
+"product_quantity": 700,
+"product_quantity_unit": "ml",
+"categories_tags": [
+"en:beverages-and-beverages-preparations",
+"en:beverages",
+"en:alcoholic-beverages",
+"en:liqueurs"
+]
+},
+"location": {
+"id": 4445,
+"osm_name": "Alcampo",
+"osm_brand": "Alcampo",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08002",
+"osm_address_city": "Barcelona",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 1028,
+"type": "PRODUCT",
+"product_code": "8410199002402",
+"price": 2.39,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2023-12-15",
+"product": {
+"code": "8410199002402",
+"product_name": "Horno Al punto de sal",
+"product_quantity": 150,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:snacks",
+"en:cereals-and-potatoes",
+"en:salty-snacks",
+"en:appetizers",
+"en:chips-and-fries",
+"en:potatoes-and-their-products",
+"en:crisps",
+"en:salty-snacks-made-from-potato",
+"en:crisps-made-from-reconstituted-potato"
+]
+},
+"location": {
+"id": 4,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08980",
+"osm_address_city": "Sant Feliu de Llobregat",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 332171,
+"type": "PRODUCT",
+"product_code": "5000157024671",
+"price": 1.3,
+"currency": "EUR",
+"price_is_discounted": true,
+"price_per": null,
+"category_tag": null,
+"date": "2026-09-18",
+"product": {
+"code": "5000157024671",
+"product_name": "Beanz in a rich tomato sauce",
+"product_quantity": 415,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:legumes-and-their-products",
+"en:fruits-and-vegetables-based-foods",
+"en:legumes",
+"en:vegetable-based-foods-and-beverages",
+"en:canned-foods",
+"en:vegetables-based-foods",
+"en:canned-plant-based-foods",
+"en:prepared-vegetables",
+"en:baked-beans-in-tomato-sauce",
+"en:canned-legumes",
+"en:canned-common-beans"
+]
+},
+"location": {
+"id": 4293,
+"osm_name": "Mercadona",
+"osm_brand": "Mercadona",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "03690",
+"osm_address_city": "Sant Vicent del Raspeig / San Vicente del Raspeig",
+"osm_address_country_code": "ES"
+}
+},
+{
+"id": 119693,
+"type": "PRODUCT",
+"product_code": "8422410176908",
+"price": 0.69,
+"currency": "EUR",
+"price_is_discounted": false,
+"price_per": null,
+"category_tag": null,
+"date": "2025-06-07",
+"product": {
+"code": "8422410176908",
+"product_name": "Mongetes",
+"product_quantity": 570,
+"product_quantity_unit": "g",
+"categories_tags": [
+"en:plant-based-foods-and-beverages",
+"en:plant-based-foods",
+"en:legumes-and-their-products",
+"en:legumes",
+"en:canned-foods",
+"en:canned-plant-based-foods",
+"en:canned-legumes",
+"en:canned-common-beans",
+"en:canned-white-common-beans"
+]
+},
+"location": {
+"id": 3066,
+"osm_name": "Bonpreu",
+"osm_brand": "Bonpreu",
+"osm_tag_value": "supermarket",
+"osm_address_postcode": "08100",
+"osm_address_city": "Mollet del Vallès",
+"osm_address_country_code": "ES"
+}
+}
+]

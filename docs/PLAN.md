@@ -1,87 +1,90 @@
-# Price tracker: plan
+# Open Prices Spain: data quality and coverage report
 
-Price history and drop alerts for groceries in Spain, built on open crowdsourced data.
-Pick a product, see how its price moved in each supermarket chain (Mercadona, Carrefour,
-Lidl and others), compare chains, and get an email when the price drops.
+A pipeline and dashboard that measure how well crowdsourced grocery prices cover Spain:
+which chains, provinces and products have data, how fresh it is, and how trustworthy each
+record is. Data comes from [Open Prices](https://prices.openfoodfacts.org) (Open Food Facts).
+
+The repository folder and GitHub repo are still called `price-tracker` from the first idea.
+
+## History of the idea (kept on purpose)
+
+1. First idea: price history and drop alerts for Mercadona, Carrefour and Lidl.
+2. Mercadona's `robots.txt` has `Disallow: /api`, and Carrefour and Lidl forbid scraping, so
+   no supermarket site is scraped.
+3. Open Prices looked like 353k Spanish prices. That number was the worldwide total: a filter
+   was silently ignored. With the right filter (`location__osm_address_country_code=ES`)
+   Spain has **1,220 prices, 1,094 products, 8 products with 3 or more observations**
+   (measured 2026-12-03). Price history and drop alerts are not viable.
+4. Fuel prices (MINETUR) were the next choice, but the API answered 503 for more than a day.
+5. Decision 2026-12-04: use the data that exists and make the gaps the subject.
 
 ## Goal
 
-Show data engineering plus a web front end on real, messy data: incremental ingestion,
-normalisation, a time series store, drop detection and a small Next.js app. Everything
-must be free and must not require a payment card.
+Show data engineering and honest analysis on small, messy, real data: validation,
+normalisation, quality flags, coverage metrics, a scheduled pipeline and a dashboard. It is
+also useful to the Open Prices community: it shows where contributions are most needed.
+Everything must be free and must not require a payment card.
 
-## Data source and ethics
+## What the real data looks like (2026-12-03 snapshot)
 
-Source: **Open Prices** (Open Food Facts), `prices.openfoodfacts.org/api/v1`. It is an open
-API meant to be consumed, with about 350k price records for Spain (checked 2026-12-03).
-
-Decision log:
-
-- The Mercadona web API answers, but `tienda.mercadona.es/robots.txt` has `Disallow: /api`,
-  and Carrefour and Lidl forbid automated scraping. The project does **not** scrape any
-  supermarket site. This choice is explained in the README.
-- Open Prices is crowdsourced: coverage is uneven and some chains have few points. The UI
-  shows how many observations back every chart and hides series that are too thin. The
-  README states this limit plainly.
-- Be a good client: identify with a descriptive User-Agent, paginate politely, cache,
-  and ingest incrementally (only prices newer than the last run).
-- Data is licensed ODbL: the app credits Open Food Facts and links the licence.
+- 1,220 Spanish records. Chains: Bonpreu 162, Mercadona 149, Supeco 146, Lidl 120,
+  Alcampo 87, Carrefour (all banners) about 125, then smaller ones.
+- Quality problems found: currencies other than EUR (ADP, USD, PLN, missing), a 995 EUR
+  price, 32 records of type CATEGORY (no product), 33 records without a product, 31% of
+  products without quantity and unit, 49 discounted prices, no province field (derive it from
+  the postcode), a few records without a date.
+- Records per year: 2026 461, 2025 439, 2024 263, older 54.
 
 ## Architecture
 
 ```
-Open Prices API -> ingest (Python) -> normalise -> Postgres (Neon)
-                                          |
-                          drop detector -> alerts table -> email (Resend)
-                                          |
-                          Next.js app (search, history chart, chain comparison)
+Open Prices API -> ingest (Python) -> parse + validate -> quality flags -> coverage metrics
+                                                              |
+                                              JSON snapshot (web/public/data)
+                                                              |
+                                                   Next.js dashboard (static)
+weekly GitHub Action -> re-run ingest -> commit snapshot -> Vercel redeploys
 ```
 
-The core (normalisation, unit prices, outlier filter, drop rules) is plain Python with no
-HTTP or database imports, so tests are fast. HTTP and storage sit behind small interfaces.
+No database: the dataset is small, a versioned JSON snapshot is simpler, free and makes
+history visible in git. The core (parsing, units, flags, metrics) is plain Python with no
+HTTP or file imports; HTTP and files sit at the edge.
 
-## Stack
+## Quality flags (each record gets zero or more)
 
-- Ingestion and analysis: Python 3.12, httpx, SQLAlchemy or psycopg, pytest, ruff.
-- Database: Neon Postgres (free), local Postgres for tests.
-- Web: Next.js (App Router, TypeScript strict) on Vercel, a chart library with accessible
-  output.
-- Schedule: GitHub Actions daily cron runs the ingestion.
-- Email: Resend, as in salon-booking (account still to create).
+`not_eur`, `no_product` (category price or missing product), `no_date`, `no_quantity`,
+`unknown_unit`, `price_outlier` (far from the median of comparable records), `discounted`,
+`not_supermarket`, `no_location_postcode`. A record is *usable for comparison* when it has no
+blocking flag. The report states how many records pass.
 
-## Normalisation rules (the interesting part)
+## Coverage metrics
 
-- Keep only EUR, Spain, supermarket locations; map brand names to a chain
-  (Mercadona, Carrefour, Lidl, Dia, Alcampo, ...).
-- Unit price: convert to price per kg or per litre from product quantity and unit;
-  skip records where the unit is unknown instead of guessing.
-- Discount flag: keep the original price and the discounted price, never mix them in one series.
-- Outliers: drop prices far from the product's median (typos, wrong unit), logged and counted.
-- Dedup: one price per product, chain and day (median if several).
+- By chain (banners merged: Carrefour Express/Market into Carrefour) and by province.
+- By month: contributions over time and freshness (share of records newer than 12 months).
+- Products: observations per product, products seen in two or more chains, products with
+  three or more observations (the minimum for any history).
+- Unit prices (per kg or litre) where quantity and unit allow it.
+- "Most needed" list: popular products with a single observation or a single chain.
 
-## Alerts
+## Dashboard
 
-A user watches a product (optionally one chain) with a threshold: any drop, or at least X%
-below the 30-day median. Evaluation runs after each ingestion. Emails contain only the
-product, old and new price and a link. No accounts: the alert link carries a token to
-confirm and to unsubscribe. Privacy: store only email, watch rules and tokens; state it in
-the README; the repo never contains real addresses or keys.
+Plain Next.js with accessible charts: coverage by chain and province, contributions per
+month, quality scorecard with the counts above, the most needed products, a method section
+and the Open Food Facts credit and ODbL licence. Every number links to how it is computed.
 
 ## Phases
 
-0. Skeleton: Python package, Next.js app, CI (ruff, pytest, lint, typecheck, build).
-1. Core: normalisation, unit prices, outliers, dedup, drop rules, with tests and property-style
-   checks on synthetic data.
-2. Ingestion: Open Prices client, incremental runs, store, migrations, tests against recorded
-   responses and a local Postgres.
-3. Web read side: product search, history chart, chain comparison, observation counts, credit
-   and licence footer.
-4. Alerts: watch form, confirm and unsubscribe tokens, evaluation job, email.
-5. Schedule and deploy: GitHub Actions cron, Neon, Vercel, first real run, check cron logs.
-6. Final: README with architecture and trade-offs, GIF, portfolio card, LinkedIn entry,
-   Obsidian note, post date (tell date and time before scheduling). CV keeps 4 projects.
+0. Skeleton: Python package, Next.js app, CI. DONE 2026-12-03.
+1. Core (pure Python, tested): record parsing, chain mapping, province from postcode, unit
+   price, quality flags, coverage metrics. Tests use a small real fixture.
+2. Ingestion: polite API client (User-Agent, pagination, retries), full snapshot to JSON,
+   tests against recorded responses.
+3. Dashboard: read the snapshot, charts, scorecard, most-needed list.
+4. Schedule and deploy: weekly GitHub Action commits the snapshot, Vercel deploy.
+5. Final: README with method and limits, GIF, portfolio card, LinkedIn entry, Obsidian note,
+   post date (tell date and time before scheduling). CV keeps 4 projects.
 
-## Open questions for phase 0
+## Limits to state in the README
 
-- Which Python version CI uses (3.12) and how the repo splits `ingest/` and `web/`.
-- Whether the first release needs a seed dataset committed for demos (small, ODbL credited).
+Crowdsourced and small: the figures describe contribution, not market prices. No claim is
+made about which chain is cheaper.
