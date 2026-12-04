@@ -80,7 +80,8 @@ and the Open Food Facts credit and ODbL licence. Every number links to how it is
 2. Ingestion: polite API client (User-Agent, pagination, retries), full snapshot to JSON,
    tests against recorded responses.
 3. Dashboard: read the snapshot, charts, scorecard, most-needed list.
-4. Schedule and deploy: weekly GitHub Action commits the snapshot, Vercel deploy.
+4. Schedule and deploy: weekly GitHub Action commits the snapshot, Vercel deploy. DONE 2026-12-04
+   (live at open-prices-spain.vercel.app; the commit path was tested with an aged snapshot).
 5. Final: README with method and limits, GIF, portfolio card, LinkedIn entry, Obsidian note,
    post date (tell date and time before scheduling). CV keeps 4 projects.
 

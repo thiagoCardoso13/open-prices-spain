@@ -4,6 +4,8 @@ How well does crowdsourced grocery price data cover Spain? This project ingests 
 records of [Open Prices](https://prices.openfoodfacts.org) (Open Food Facts), flags data quality
 problems, and reports coverage by chain, province, month and product.
 
+**Live: https://open-prices-spain.vercel.app**
+
 > Work in progress. See [docs/PLAN.md](docs/PLAN.md) for the plan, phases and how the idea
 > changed (the repo name `price-tracker` comes from the first idea).
 
@@ -27,6 +29,13 @@ The client identifies itself with a User-Agent, reads 100 records per page with 
 between pages, and retries transient errors with doubling waits. It stops with an error if a
 record comes from another country (the API ignores unknown filters silently), and it keeps the
 old snapshot if the API answers with nothing.
+
+## How it stays fresh
+
+A GitHub Action (`.github/workflows/snapshot.yml`) runs every Monday, rebuilds the snapshot from
+the API and commits `web/public/data/coverage.json` only if it changed. Vercel redeploys from
+every push to `main`. If the API fails or answers with nothing, the job fails and the old
+snapshot stays.
 
 ## Layout
 
