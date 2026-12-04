@@ -4,7 +4,7 @@ A pipeline and dashboard that measure how well crowdsourced grocery prices cover
 which chains, provinces and products have data, how fresh it is, and how trustworthy each
 record is. Data comes from [Open Prices](https://prices.openfoodfacts.org) (Open Food Facts).
 
-The repository folder and GitHub repo are still called `price-tracker` from the first idea.
+The repository was first called `price-tracker`, after the first idea, and was renamed to `open-prices-spain`. The Python package keeps the old name (`price_tracker`).
 
 ## History of the idea (kept on purpose)
 
