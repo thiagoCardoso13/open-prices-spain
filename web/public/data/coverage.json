@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "by_chain": [
     {
       "chain": "Bonpreu",
@@ -8,8 +8,8 @@
     },
     {
       "chain": "Mercadona",
-      "records": 160,
-      "usable": 120
+      "records": 164,
+      "usable": 123
     },
     {
       "chain": "Supeco",
@@ -23,8 +23,8 @@
     },
     {
       "chain": "Lidl",
-      "records": 120,
-      "usable": 84
+      "records": 122,
+      "usable": 85
     },
     {
       "chain": "Alcampo",
@@ -584,7 +584,7 @@
     },
     {
       "month": "2026-12",
-      "records": 35
+      "records": 41
     }
   ],
   "by_province": [
@@ -594,7 +594,7 @@
     },
     {
       "province": "Madrid",
-      "records": 138
+      "records": 144
     },
     {
       "province": "Girona",
@@ -720,14 +720,14 @@
     "no_date": 3,
     "no_postcode": 10,
     "no_product": 32,
-    "no_quantity": 348,
+    "no_quantity": 350,
     "not_eur": 8,
-    "not_supermarket": 214,
+    "not_supermarket": 216,
     "unknown_unit": 1
   },
   "freshness": {
-    "last_12_months": 464,
-    "share": 0.3803
+    "last_12_months": 470,
+    "share": 0.3834
   },
   "most_needed": [
     {
@@ -909,12 +909,12 @@
     }
   ],
   "products": {
-    "distinct": 1093,
+    "distinct": 1099,
     "in_several_chains": 13,
-    "single_observation": 1010,
+    "single_observation": 1016,
     "with_history": 7
   },
-  "records": 1220,
+  "records": 1226,
   "rejected": 0,
   "source": {
     "country": "ES",
@@ -922,5 +922,5 @@
     "name": "Open Prices (Open Food Facts)",
     "url": "https://prices.openfoodfacts.org"
   },
-  "usable": 832
+  "usable": 836
 }
