@@ -90,7 +90,7 @@ def test_retries_transient_errors_with_doubling_waits():
         return {"ok": True}
 
     assert fetch_with_retries("u", flaky, attempts=4, sleep=waits.append) == {"ok": True}
-    assert waits == [1, 2, 4]
+    assert waits == [5, 10, 20]
 
 
 def test_gives_up_after_the_attempts():

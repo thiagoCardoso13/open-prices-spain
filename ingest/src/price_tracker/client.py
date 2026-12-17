@@ -22,7 +22,7 @@ class ApiError(RuntimeError):
     """The API failed in a way retries did not fix, or sent data we cannot trust."""
 
 
-def http_fetch(url: str, timeout: float = 30.0) -> dict[str, Any]:
+def http_fetch(url: str, timeout: float = 60.0) -> dict[str, Any]:
     request = urllib.request.Request(
         url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"}
     )
@@ -39,17 +39,17 @@ def _retryable(error: Exception) -> bool:
 def fetch_with_retries(
     url: str,
     fetch: Fetch = http_fetch,
-    attempts: int = 4,
+    attempts: int = 6,
     sleep: Callable[[float], None] = time.sleep,
 ) -> dict[str, Any]:
-    """Fetch one URL, retrying transient failures with doubling waits (1 s, 2 s, 4 s)."""
+    """Fetch one URL, retrying transient failures with doubling waits (5 s up to 80 s)."""
     for attempt in range(1, attempts + 1):
         try:
             return fetch(url)
         except Exception as error:  # noqa: BLE001 - re-raised unless retryable
             if not _retryable(error) or attempt == attempts:
                 raise ApiError(f"request failed after {attempt} attempt(s): {error}") from error
-            sleep(2 ** (attempt - 1))
+            sleep(5 * 2 ** (attempt - 1))
     raise AssertionError("unreachable")
 
 
