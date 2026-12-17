@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-17",
   "by_chain": [
     {
       "chain": "Bonpreu",
@@ -13,8 +13,8 @@
     },
     {
       "chain": "Supeco",
-      "records": 146,
-      "usable": 85
+      "records": 145,
+      "usable": 84
     },
     {
       "chain": "Carrefour",
@@ -32,14 +32,14 @@
       "usable": 39
     },
     {
+      "chain": "Eroski",
+      "records": 34,
+      "usable": 15
+    },
+    {
       "chain": "Dia",
       "records": 27,
       "usable": 18
-    },
-    {
-      "chain": "Eroski",
-      "records": 26,
-      "usable": 12
     },
     {
       "chain": "Lupa",
@@ -78,8 +78,8 @@
     },
     {
       "chain": "Aldi",
-      "records": 14,
-      "usable": 10
+      "records": 15,
+      "usable": 11
     },
     {
       "chain": "Mi Alcampo",
@@ -397,6 +397,11 @@
       "usable": 1
     },
     {
+      "chain": "Supermercados MAS",
+      "records": 1,
+      "usable": 1
+    },
+    {
       "chain": "Veritas",
       "records": 1,
       "usable": 0
@@ -532,7 +537,7 @@
     },
     {
       "month": "2025-11",
-      "records": 291
+      "records": 290
     },
     {
       "month": "2025-12",
@@ -584,13 +589,13 @@
     },
     {
       "month": "2026-12",
-      "records": 41
+      "records": 51
     }
   ],
   "by_province": [
     {
       "province": "Barcelona",
-      "records": 516
+      "records": 515
     },
     {
       "province": "Madrid",
@@ -613,11 +618,11 @@
       "records": 48
     },
     {
-      "province": "Granada",
-      "records": 36
+      "province": "Gipuzkoa",
+      "records": 44
     },
     {
-      "province": "Gipuzkoa",
+      "province": "Granada",
       "records": 36
     },
     {
@@ -658,7 +663,7 @@
     },
     {
       "province": "Cádiz",
-      "records": 11
+      "records": 12
     },
     {
       "province": "Illes Balears",
@@ -677,11 +682,11 @@
       "records": 10
     },
     {
-      "province": "Tarragona",
-      "records": 5
+      "province": "Sevilla",
+      "records": 6
     },
     {
-      "province": "Sevilla",
+      "province": "Tarragona",
       "records": 5
     },
     {
@@ -720,14 +725,14 @@
     "no_date": 3,
     "no_postcode": 10,
     "no_product": 32,
-    "no_quantity": 350,
+    "no_quantity": 355,
     "not_eur": 8,
-    "not_supermarket": 216,
+    "not_supermarket": 224,
     "unknown_unit": 1
   },
   "freshness": {
-    "last_12_months": 470,
-    "share": 0.3834
+    "last_12_months": 477,
+    "share": 0.3862
   },
   "most_needed": [
     {
@@ -909,12 +914,12 @@
     }
   ],
   "products": {
-    "distinct": 1099,
+    "distinct": 1109,
     "in_several_chains": 13,
-    "single_observation": 1016,
+    "single_observation": 1027,
     "with_history": 7
   },
-  "records": 1226,
+  "records": 1235,
   "rejected": 0,
   "source": {
     "country": "ES",
@@ -922,5 +927,5 @@
     "name": "Open Prices (Open Food Facts)",
     "url": "https://prices.openfoodfacts.org"
   },
-  "usable": 836
+  "usable": 840
 }
